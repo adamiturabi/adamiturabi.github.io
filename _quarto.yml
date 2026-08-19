@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  post-render:
+    - "cp google82f5d2482ec76558.html docs"
 
 website:
   title: "adamiturabi"
