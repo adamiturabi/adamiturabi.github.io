@@ -15,6 +15,7 @@ Here is a list of some of my projects:
   It is a work in progress.
 * [قواعد كتابة الهمزة](https://adamiturabi.github.io/hamza-rules-arabic/)  
   Rules for writing hamza.
+* A web-book navigator for the PDFs of [Howell's _A grammar of the Classical Arabic Language_](https://adamiturabi.github.io/howell-navigator/) (1880--1911).
 * [Minimum(ish) Working Example of Quarto with Arabic RTL text in an LTR document](https://adamiturabi.github.io/quarto-arabic-mwe)
 * [Hava Arabic Dictionary digitization project ](https://adamiturabi.github.io/hava-dig)  
   (work in progress)
