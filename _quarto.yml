@@ -20,7 +20,7 @@ website:
       - href: arabic-tutorial-book/index.html
         text: A Second Course in Standard Classical Arabic
       - href: howell-navigator/index.html
-        text: Howell's A Grammar of Classical Arabic
+        text: Howell's A Grammar of the Classical Arabic Language
     - href: about.qmd
       text: About
 
