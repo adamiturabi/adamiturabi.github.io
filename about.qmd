@@ -1,7 +1,6 @@
 # About
 
-To send me a message,
-open a new discussion on this website's repo page on GitHub:
-<https://github.com/adamiturabi/adamiturabi.github.io/discussions>
+To reach me,
+open a new discussion topic [here](https://github.com/adamiturabi/adamiturabi.github.io/discussions).
 
 
