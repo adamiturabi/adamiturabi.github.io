@@ -170,8 +170,8 @@
     ]
   },
   {
-    "objectID": "content/script.html#connecting-hamzah",
-    "href": "content/script.html#connecting-hamzah",
+    "objectID": "content/script.html#sec-hamza_wasl",
+    "href": "content/script.html#sec-hamza_wasl",
     "title": "2  The Arabic script",
     "section": "2.10 Connecting hamzah",
     "text": "2.10 Connecting hamzah\nSome words in arabic begin with a ◌ْ. When this occurs a connecting hamzah ٱ (written as a tiny صـ on an alif) is put before it. For example:\n\nٱبْنٌ ‑bnun \nٱسْمٌ ‑smun \nٱسْتِعْمَالٌ ‑stiɛmālun \nٱلْكِتَابُ ‑lkitābu \n\nIf such a word comes in the beginning of a sentence, after a pause, then the connecting hamzah is pronounced as a hamzah. And it is given a vowel mark (◌ِ, ◌َ, or ◌ُ) which is appropriate for the kind of connecting hamzah that the word has. Otherwise the connecting hamzah is not pronounced and the word is connected to the final vowel of the previous word in pronunciation. We will transcribe connecting hamzah with a hyphen ‑, as above. Examples of connecting hamzah:\n\nٱِفْتَحِ ٱلْبَابَ\nʾiftaḥi ‑lbāba\n\nIn example (1) above, The first connecting hamzah is given a ◌ِ (ٱِفْتَحِ) because it is in the beginning of a sentence after a pause. And the second connecting hamzah (ٱلْبَابَ) is not pronounced because it is connected to the word before it.\n\nٱُنْظُرْ\nʾunḍ͡hur\n\nIf the previous word does not end with a vowel, then a helper vowel is added. The most common helper vowel is ◌ِ. Example:\n\nزَيْدٌ ٱلْكَرِيمُ\nzayduni ‑lkarīmu\n\nWhen one word ends in a long vowel and the next word begins with a connecting hamzah, the long vowel becomes a short vowel in pronunciation, but in writing the long vowel’s letter is retained. For example:\n\nأَخَذَ مِنَّا ٱلْكِتَابَ\nʾak͡had͡ha minna ‑lkitāba\nذُو ٱلْقَرْنَيْنِ\nd͡hu ‑lqarnayni\nفِي ٱلْبَيْتِ\nfi ‑lbayti\n\nEven though connecting hamzah has a specific pronunciation mark (ٱ), in most texts, a regular alif (ا) is used, and the reader is supposed to know that it is a connecting hamzah. We will typically follow that convention, except when introducing a new word that has connecting hamzah.",
@@ -225,6 +225,26 @@
     "title": "3  The common noun",
     "section": "3.3 Case",
     "text": "3.3 Case\nHave you noticed that all the nouns that we have studied so far did not have a vowel mark (◌َ, ◌ِ, ◌ُ, etc.) on their final letter?\nIn fact, the ending of a noun is variable, depending on its case. The case of a noun changes depending on its function in a sentence. Arabic has three cases for nouns. The following table shows these cases using the example noun كِتَاب kitāb « book ».\n\n\n\nCase\nIndefinite noun\nDefinite noun\n\n\n\n\nu-case\nكِتَابٌ\nاَلْكِتَابُ\n\n\na-case\nكِتَابًا\nاَلْكِتَابَ\n\n\ni-case\nكِتَابٍ\nاَلْكِتَابِ\n\n\n\nFrom the above table, we can see that the noun كِتَاب has different case-markers. ◌ُ is the case-marker for the u-case. ◌َ is the case-marker for the a-case. And ◌ِ is the case-marker for the i-case.\nTanwīn is then added to the case-marker for indefinite nouns. And, as we learned in Section 2.6.5, when we add ◌ً to a noun, we will also typically add a silent alif.\nThe u-case can be considered the default case. We will see nouns in their different cases when we learn how to form sentences, if Allah wills.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>The common noun</span>"
+    ]
+  },
+  {
+    "objectID": "content/common_noun.html#nouns-beginning-with-connecting-hamzah",
+    "href": "content/common_noun.html#nouns-beginning-with-connecting-hamzah",
+    "title": "3  The common noun",
+    "section": "3.4 Nouns beginning with connecting hamzah",
+    "text": "3.4 Nouns beginning with connecting hamzah\nSome nouns begin with a connecting hamzah (see Section 2.10). For example:\n\nٱبْن ‑bn \nٱسْم ‑sm \n\nUsually, the connecting hamzah will be written as a normal alif (ا) instead of ٱ: ابْن, اسْم. When these nouns are the first word after a pause, then the connecting hamzah will be pronounced with a ◌ِ:\n\nاِبْن ibn \nاِسْم ism \n\nIn most texts, the ◌ِ will not be typically be written under the ا, and the reader is expected to know when to pronounce it.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>The common noun</span>"
+    ]
+  },
+  {
+    "objectID": "content/common_noun.html#the-connecting-hamzah-in-ال",
+    "href": "content/common_noun.html#the-connecting-hamzah-in-ال",
+    "title": "3  The common noun",
+    "section": "3.5 The connecting hamzah in ال",
+    "text": "3.5 The connecting hamzah in ال\nThe alif in ال « the » also has a connecting hamzah :ٱل. It is pronounced with a ◌َ only after a pause. Otherwise it is connected to the previous word. As before, the ◌َ will not typically be written on the alif.\n\n3.5.1 ال followed by a connecting hamzah\nIt is possible for ال « the » to be followed by a word that itself begins with a connecting hamzah. In this case the ل in ال is changed to take a ◌ِ instead of a ◌ْ. For example:\n\nاَلِاسْمُ لِــلِابْنِ\nalismu lilibni\n« The name is for the son. »",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>The common noun</span>"
     ]
@@ -290,763 +310,723 @@
     ]
   },
   {
-    "objectID": "content/prepositions.html#usage-notes",
-    "href": "content/prepositions.html#usage-notes",
+    "objectID": "content/prepositions.html#من-and-عن-followed-by-a-connecting-hamzah",
+    "href": "content/prepositions.html#من-and-عن-followed-by-a-connecting-hamzah",
     "title": "5  Prepositions",
-    "section": "5.4 Usage notes",
-    "text": "5.4 Usage notes\n\nTranslating the Arabic prepositions and differences with English\nThe translations we have given for the Arabic prepositions are general. In context, we may translate them with a different English word. For example, فِي generally means « in ». But in some contexts, it may be translated as « regarding ». Similarly, « ean » can mean « from », but in some contexts it can mean « about » or « with ».\n\n\nبِ\nبِ is a multi-meaninged preposition. Its range of meanings includes:\n\nnext to\nby\nat\nwith\na bit of\n\n\n\nبِ and فِي\nWith places, بِ can be used instead of فِي to mean « in ». So, for example, بِالْمَدِينَةِ can be used to mean « in the city » instead of فِي الْمَدِينَةِ.\n\n\nمَعَ and بِ\nمَعَ and بِ can both signify « with ». But the difference is that مَعَ means « together with ». Whereas بِ (as « with ») means to use something as an object. For example, to translate « he played with the toy » and [I wrote with the pen]{trans} we would use بِ.\nAnd to translate « He went with them » we would use مَعَ.\n\n\nلِ and إِلَىٰ\nIn addition to meaning « for », لِ is often used to mean « to ». So it can sometimes be used instead of إِلَىٰ.",
+    "section": "5.4 مِنْ and عَنْ followed by a connecting hamzah",
+    "text": "5.4 مِنْ and عَنْ followed by a connecting hamzah\nمِنْ and عَنْ both end with a ◌ْ. When the word following them begins with ال then مِنْ gets a ◌َ at its end and عَنْ gets a ◌ِ. For example:\n\nمِــنَ الرَّجُلِ\nmina ‑rrajuli\n« from the man »\nعَــنِ الرَّجُلِ\nɛani ‑rrajuli\n« about the man »\n\nWhen the word following them begins a connecting hamzah that is not ال, then both مِنْ and عَنْ get a ◌ِ. For example:\n\nمِــنِ ابْــنٍ\nmini ‑bnin\n« from a son »\nعَــنِ ابْــنٍ\nɛani ‑bnin\n« about a son »",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Prepositions</span>"
     ]
   },
   {
-    "objectID": "content/wasla.html",
-    "href": "content/wasla.html",
-    "title": "6  Connecting hamzah",
-    "section": "",
-    "text": "6.1 اَلْ\nThe letter hamzah ء is written, sometimes by itself, and sometimes seated on (or under) a vowel letter, thus:\nIn any case, it is pronounced the same.\nThere is a special kind of hamzah, called a connecting hamzah. It always occurs on an alif. It can be written like this: ٱ. But it is often not written at all, so we will simply see an alif and we will have to know that it contains a connecting hamzah. Here is an example of a word that begins with a connecting hamzah:\nA connecting hamzah is called a connecting hamzah because its sound is only pronounced if it occurs in the beginning of a speech utterance. Otherwise, it is not pronounced and the last vowel of the letter preceding it is connected to the ◌ْ following the alif. For example:\nSee how, in the examples above, the alif in ابْن is not pronounced with a ◌ِ. Instead the vowel of the preceding letter is connected to بْ in ابْن.\nWhen connecting hamzah occurs in the beginning of a speech utterance, then it will usually be pronounced with a ◌ِ. There are exceptions and we will explain them as they come up, if Allah wills.\nAs we know, اَلْ means « the ».\nThe alif in اَلْ actually has a connecting hamzah on it. So, consistent with what we have explained, it will only be pronounced in the beginning of a speech utterance. For example:\nAlso, exceptionally, اَلْ « the » is pronounced with a ◌َ instead of ◌ِ.",
+    "objectID": "content/prepositions.html#usage-notes",
+    "href": "content/prepositions.html#usage-notes",
+    "title": "5  Prepositions",
+    "section": "5.5 Usage notes",
+    "text": "5.5 Usage notes\n\nTranslating the Arabic prepositions and differences with English\nThe translations we have given for the Arabic prepositions are general. In context, we may translate them with a different English word. For example, فِي generally means « in ». But in some contexts, it may be translated as « regarding ». Similarly, « ean » can mean « from », but in some contexts it can mean « about » or « with ».\n\n\nبِ\nبِ is a multi-meaninged preposition. Its range of meanings includes:\n\nnext to\nby\nat\nwith\na bit of\n\n\n\nبِ and فِي\nWith places, بِ can be used instead of فِي to mean « in ». So, for example, بِالْمَدِينَةِ can be used to mean « in the city » instead of فِي الْمَدِينَةِ.\n\n\nمَعَ and بِ\nمَعَ and بِ can both signify « with ». But the difference is that مَعَ means « together with ». Whereas بِ (as « with ») means to use something as an object. For example, to translate « he played with the toy » and [I wrote with the pen]{trans} we would use بِ.\nAnd to translate « He went with them » we would use مَعَ.\n\n\nلِ and إِلَىٰ\nIn addition to meaning « for », لِ is often used to mean « to ». So it can sometimes be used instead of إِلَىٰ.",
     "crumbs": [
-      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Connecting hamzah</span>"
-    ]
-  },
-  {
-    "objectID": "content/wasla.html#ال",
-    "href": "content/wasla.html#ال",
-    "title": "6  Connecting hamzah",
-    "section": "",
-    "text": "اَلرَّجُلُ فِي الْــبَيْتِ\narrujulu fi ‑lbayti\n« The man is in the house. »",
-    "crumbs": [
-      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Connecting hamzah</span>"
-    ]
-  },
-  {
-    "objectID": "content/wasla.html#long-vowels-before-a-connecting-hamzah",
-    "href": "content/wasla.html#long-vowels-before-a-connecting-hamzah",
-    "title": "6  Connecting hamzah",
-    "section": "6.2 Long vowels before a connecting hamzah",
-    "text": "6.2 Long vowels before a connecting hamzah\nIf the word before a connecting hamzah ends with a long vowel, then that vowel is shortened when connecting. For example\n\nإِلَى ابْـــنٍ\nila ‑bnin\n« to a son »",
-    "crumbs": [
-      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Connecting hamzah</span>"
-    ]
-  },
-  {
-    "objectID": "content/wasla.html#before-a-connecting-hamzah",
-    "href": "content/wasla.html#before-a-connecting-hamzah",
-    "title": "6  Connecting hamzah",
-    "section": "6.3 ◌ْ before a connecting hamzah",
-    "text": "6.3 ◌ْ before a connecting hamzah\nIf the word before a connecting hamzah ends with a ◌ْ, then it is usually converted to a ◌ِ in order to connect to the letter after the connecting hamzah.\nFor example, the preposition عَنْ « from, about » ends with a ◌ْ. If the word following it begins with a connecting hamzah, then عَنْ is changed to عَنِ. Example:\n\nعَــنِ الرَّجُلِ\nɛani ‑rrajuli\n« about the man »\n\nThe sound of tanwīn also ends without a vowel. When a word that has tanwīn is followed by a word that begins with a connecting hamzah, then a helper ◌ِ sound is pronounced at the end of the tanwīn. For example:\n\nزَيْدٌ الْــكَرِيمُ\nzayduni ‑lkarīmu\n« the honorable Zayd »\n\nThe exception to this rule is the preposition مِنْ followed by an ال. In this case, the ◌ْ, is converted to a ◌َ. For example:\n\nمِــنَ الرَّجُلِ\nmina ‑rrajuli\n« from the man »\n\nThis exception is only taken for مِنْ when followed by ال. If مِنْ is followed by a connecting hamzah which is not from ال, then the ◌ْ, is converted to a ◌ِ as usual. For example:\n\nمِــنِ ابْــنٍ\nmini ‑bnin\n« from a son »",
-    "crumbs": [
-      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Connecting hamzah</span>"
-    ]
-  },
-  {
-    "objectID": "content/wasla.html#ال-followed-by-a-connecting-hamzah",
-    "href": "content/wasla.html#ال-followed-by-a-connecting-hamzah",
-    "title": "6  Connecting hamzah",
-    "section": "6.4 ال followed by a connecting hamzah",
-    "text": "6.4 ال followed by a connecting hamzah\nIt is possible for ال « the » to be followed by a word that itself begins with a connecting hamzah. In this case the ل in ال is changed to take a ◌ِ instead of a ◌ْ. For example:\n\nاَلِاسْمُ لِــلِابْنِ\nalismu lilibni\n« The name is for the son. »",
-    "crumbs": [
-      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Connecting hamzah</span>"
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Prepositions</span>"
     ]
   },
   {
     "objectID": "content/j_ism_word_order.html",
     "href": "content/j_ism_word_order.html",
-    "title": "7  Word order of the nounal sentence",
+    "title": "6  Word order of the nounal sentence",
     "section": "",
-    "text": "7.1 General order of the subject and the info\nGenerally, the subject comes first and then the info. For example:\nIn example (1) above, الغُلَام « the boy » is the subject and طَالِب « a student » is the info.\nFor emphasis, the info may come before the subject:\nIn example (2) above, the info طَالِب « a student » is placed before the subject الغُلَام « the boy ».\nNow, you may be wondering: why isn’t طَالِب « a student » the subject and الغُلَام « the boy » the info?\nThe reason is that the subject generally has to be definite. A sentence is not usually very meaningful when the subject is indefinite. Even in English, it sounds awkward to say: « A student is the boy. ».\nSo when a nounal sentence has two nouns: one definite, and one indefinite, then the definite noun is typically the subject, and the indefnite noun is typically the info, regardless of their word order.\nIn ?sec-damir_fasl, we will study the formation of the nounal sentence when both the subject and the info are definite.",
+    "text": "6.1 General order of the subject and the info\nGenerally, the subject comes first and then the info. For example:\nIn example (1) above, الغُلَام « the boy » is the subject and طَالِب « a student » is the info.\nFor emphasis, the info may come before the subject:\nIn example (2) above, the info طَالِب « a student » is placed before the subject الغُلَام « the boy ».\nNow, you may be wondering: why isn’t طَالِب « a student » the subject and الغُلَام « the boy » the info?\nThe reason is that the subject generally has to be definite. A sentence is not usually very meaningful when the subject is indefinite. Even in English, it sounds awkward to say: « A student is the boy. ».\nSo when a nounal sentence has two nouns: one definite, and one indefinite, then the definite noun is typically the subject, and the indefnite noun is typically the info, regardless of their word order.\nIn ?sec-damir_fasl, we will study the formation of the nounal sentence when both the subject and the info are definite.",
     "crumbs": [
-      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Word order of the nounal sentence</span>"
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Word order of the nounal sentence</span>"
     ]
   },
   {
     "objectID": "content/j_ism_word_order.html#general-order-of-the-subject-and-the-info",
     "href": "content/j_ism_word_order.html#general-order-of-the-subject-and-the-info",
-    "title": "7  Word order of the nounal sentence",
+    "title": "6  Word order of the nounal sentence",
     "section": "",
     "text": "الْغُلَامُ طَالِبٌ\nalg͡hulāmu ṭālibun\n« The boy is a student. »\n\n\n\n\nطَالِبٌ الْغُلَامُ\nṭālibuni ‑lg͡hulāmu\n« A student, the boy is. »",
     "crumbs": [
-      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Word order of the nounal sentence</span>"
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Word order of the nounal sentence</span>"
     ]
   },
   {
     "objectID": "content/j_ism_word_order.html#an-indefinite-subject-and-a-prepositional-phrase-info",
     "href": "content/j_ism_word_order.html#an-indefinite-subject-and-a-prepositional-phrase-info",
-    "title": "7  Word order of the nounal sentence",
-    "section": "7.2 An indefinite subject and a prepositional phrase info",
-    "text": "7.2 An indefinite subject and a prepositional phrase info\nAn exception is made for an indefinite subject when the info is a prepositional phrase. But the problem is that the normal word order of the subject followed by the info does not typically signify a complete sentence. For example:\n\nرَجُلٌ فِي الْبَيْتِ\nrajulun fi ‑lbayti\n« a man in the house »\n\nExample (3) will typically not be understood as a complete sentence. Rather, it will usually be understood as a phrase. The meaning of the word « is » is usually missing from its signification.\nIn order to make it a complete sentence, we will put the prepositional phrase before the subject. So we will say:\n\nفِي الْبَيْتِ رَجُلٌ\nfi ‑lbayti rajulun\n« In the house, is a man »\n\nNow the meaning of the word « is » is present. And the sentence is complete. فِي الْبَيْتِ fi ‑lbayti is the info, and رَجُلٌ rajulun is the subject. English will usually express such sentences with the formula « there is a … ». So in English, we may translate example (4) as « There is a man in the house ».\nHere is another example:\n\nعَلَى الْكُرْسِيِّ كِتَابٌ\nɛala ‑lkursiyyi kitābun\n« There is a book on the chair. »",
+    "title": "6  Word order of the nounal sentence",
+    "section": "6.2 An indefinite subject and a prepositional phrase info",
+    "text": "6.2 An indefinite subject and a prepositional phrase info\nAn exception is made for an indefinite subject when the info is a prepositional phrase. But the problem is that the normal word order of the subject followed by the info does not typically signify a complete sentence. For example:\n\nرَجُلٌ فِي الْبَيْتِ\nrajulun fi ‑lbayti\n« a man in the house »\n\nExample (3) will typically not be understood as a complete sentence. Rather, it will usually be understood as a phrase. The meaning of the word « is » is usually missing from its signification.\nIn order to make it a complete sentence, we will put the prepositional phrase before the subject. So we will say:\n\nفِي الْبَيْتِ رَجُلٌ\nfi ‑lbayti rajulun\n« In the house, is a man »\n\nNow the meaning of the word « is » is present. And the sentence is complete. فِي الْبَيْتِ fi ‑lbayti is the info, and رَجُلٌ rajulun is the subject. English will usually express such sentences with the formula « there is a … ». So in English, we may translate example (4) as « There is a man in the house ».\nHere is another example:\n\nعَلَى الْكُرْسِيِّ كِتَابٌ\nɛala ‑lkursiyyi kitābun\n« There is a book on the chair. »",
     "crumbs": [
-      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Word order of the nounal sentence</span>"
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Word order of the nounal sentence</span>"
     ]
   },
   {
     "objectID": "content/gender.html",
     "href": "content/gender.html",
-    "title": "8  The gender of nouns",
+    "title": "7  The gender of nouns",
     "section": "",
-    "text": "8.1 Persons\nIn Arabic each noun is assigned a grammatical gender.\nIf the noun refes to a male person, then it is assigned a masculine gender. Here are some examples of masculine nouns that refer to male persons:\nSimilarly, If the noun refes to a female person, then it is assigned a feminine gender. Here are some examples of feminine nouns that refer to female persons:\nAs you can see, most feminine nouns end with ة. ة is called a feminine marker. There are a few feminine nouns that do not end with a feminine marker, like أُمّ umm « a mother ».\nAlso note that the feminine of some common nouns differs from its masculine counterpart only by the addition of ة. Like: اِبْن/اِبْنَة, طَالِب/طَالِبَة, and صَاحِب/صَاحِبَة.\nWhereas other feminine common nouns differ completely, or more substantially, from their masculine counterpart. Like: رَجُل/اِمْرَأَة, أَب/أُمّ, and أَخ/أُخْت.\nFor now, we just use this information to know that we can’t always form a feminine common noun by simply adding a ة to the masculine noun.",
+    "text": "7.1 Persons\nIn Arabic each noun is assigned a grammatical gender.\nIf the noun refes to a male person, then it is assigned a masculine gender. Here are some examples of masculine nouns that refer to male persons:\nSimilarly, If the noun refes to a female person, then it is assigned a feminine gender. Here are some examples of feminine nouns that refer to female persons:\nAs you can see, most feminine nouns end with ة. ة is called a feminine marker. There are a few feminine nouns that do not end with a feminine marker, like أُمّ umm « a mother ».\nAlso note that the feminine of some common nouns differs from its masculine counterpart only by the addition of ة. Like: اِبْن/اِبْنَة, طَالِب/طَالِبَة, and صَاحِب/صَاحِبَة.\nWhereas other feminine common nouns differ completely, or more substantially, from their masculine counterpart. Like: رَجُل/اِمْرَأَة, أَب/أُمّ, and أَخ/أُخْت.\nFor now, we just use this information to know that we can’t always form a feminine common noun by simply adding a ة to the masculine noun.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The gender of nouns</span>"
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The gender of nouns</span>"
     ]
   },
   {
     "objectID": "content/gender.html#persons",
     "href": "content/gender.html#persons",
-    "title": "8  The gender of nouns",
+    "title": "7  The gender of nouns",
     "section": "",
     "text": "Masculine noun\nTranscription\nMeaning\n\n\n\n\nرَجُل\nrajul\nman\n\n\nأَب\nab\nfather\n\n\nاِبْن\nibn\nson\n\n\nأَخ\nak͡h\nbrother\n\n\nطَالِب\nṭālib\n(male) student\n\n\nصَاحِب\nṣāḥib\n(male) companion\n\n\n\n\n\n\n\nFeminine noun\nTranscription\nMeaning\n\n\n\n\nاِمْرَأَة\nimraʾah\nwoman\n\n\nأُمّ\numm\nmother\n\n\nاِبْنَة\nibnah\ndaughter\n\n\nأُخْت\nuk͡ht\nsister\n\n\nطَالِبَة\nṭālibah\n(female) student\n\n\nصَاحِبَة\nṣāḥibah\n(female) companion",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The gender of nouns</span>"
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The gender of nouns</span>"
     ]
   },
   {
     "objectID": "content/gender.html#animals",
     "href": "content/gender.html#animals",
-    "title": "8  The gender of nouns",
-    "section": "8.2 Animals",
-    "text": "8.2 Animals\nThe grammatical gender of nouns that denote animals is somewhat complicated. For some animals, there are different nouns for the male and the female animal. And for some animals, there is one commonly used noun, of an arbitrarily assigned grammatical gender, that is used for both sexes. Here are some examples:\n\n\n\nNoun\n\ngender\n\n\n\n\n\nأَسَد\nasad\nmasc.\nlion\n\n\nكَلْب\nkalb\nmasc.\ndog\n\n\nذِئْب\nd͡hiʾb\nmasc.\nwolf\n\n\nقِرْد\nqird\nmasc.\nmonkey\n\n\nثَوْر\nt͡hawr\nmasc.\nbull\n\n\nبَقَرَة\nbaqarah\nfem.\ncow\n\n\nحَمَامَة\nḥamāmah\nfem.\ndove\n\n\n\nSome of the above animals may have a noun specifically for the other gender, like:\n\n\n\nNoun\n\ngender\n\n\n\n\n\nكَلْبَة\nkalbah\nfem.\n(female) dog\n\n\nلَبْوَة\nlabwah\nfem.\nlioness\n\n\n\nBut when speaking generally, كَلْب and أَسَد can be used for the species, respectively.",
+    "title": "7  The gender of nouns",
+    "section": "7.2 Animals",
+    "text": "7.2 Animals\nThe grammatical gender of nouns that denote animals is somewhat complicated. For some animals, there are different nouns for the male and the female animal. And for some animals, there is one commonly used noun, of an arbitrarily assigned grammatical gender, that is used for both sexes. Here are some examples:\n\n\n\nNoun\n\ngender\n\n\n\n\n\nأَسَد\nasad\nmasc.\nlion\n\n\nكَلْب\nkalb\nmasc.\ndog\n\n\nذِئْب\nd͡hiʾb\nmasc.\nwolf\n\n\nقِرْد\nqird\nmasc.\nmonkey\n\n\nثَوْر\nt͡hawr\nmasc.\nbull\n\n\nبَقَرَة\nbaqarah\nfem.\ncow\n\n\nحَمَامَة\nḥamāmah\nfem.\ndove\n\n\n\nSome of the above animals may have a noun specifically for the other gender, like:\n\n\n\nNoun\n\ngender\n\n\n\n\n\nكَلْبَة\nkalbah\nfem.\n(female) dog\n\n\nلَبْوَة\nlabwah\nfem.\nlioness\n\n\n\nBut when speaking generally, كَلْب and أَسَد can be used for the species, respectively.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The gender of nouns</span>"
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The gender of nouns</span>"
     ]
   },
   {
     "objectID": "content/gender.html#inanimate-objects",
     "href": "content/gender.html#inanimate-objects",
-    "title": "8  The gender of nouns",
-    "section": "8.3 Inanimate objects",
-    "text": "8.3 Inanimate objects\nFor nouns that refer to inanimate objects, they too are given a grammatical masculine or feminine gender, even though they are not physically male or female. Here are examples of these verbs:\n\n\n\nMasculine noun\nTranscription\nMeaning\n\n\n\n\nكِتَاب\nkitāb\nbook\n\n\nبَيْت\nbayt\nhouse\n\n\nقَلَم\nqalam\npen\n\n\nشَيْء\ns͡hayʾ\nthing\n\n\nقَمَر\nqamar\nmoon\n\n\n\n\n\n\nFeminine noun\nTranscription\nMeaning\n\n\n\n\nشَجَرَة\ns͡hajarah\ntree\n\n\nمَدْرَسَة\nmadrasah\nschool\n\n\nغُرْفَة\ng͡hurfah\nroom\n\n\nمَدِينَة\nmadīnah\ncity\n\n\nشَمْس\ns͡hams\nsun\n\n\n\nAgain, we see that feminine nouns usually end with the feminine marker ة. شَمْس s͡hams « a sun » is an exception, like أُمّ « mother », in that it is feminine but it does not end with a feminine marker.",
+    "title": "7  The gender of nouns",
+    "section": "7.3 Inanimate objects",
+    "text": "7.3 Inanimate objects\nFor nouns that refer to inanimate objects, they too are given a grammatical masculine or feminine gender, even though they are not physically male or female. Here are examples of these verbs:\n\n\n\nMasculine noun\nTranscription\nMeaning\n\n\n\n\nكِتَاب\nkitāb\nbook\n\n\nبَيْت\nbayt\nhouse\n\n\nقَلَم\nqalam\npen\n\n\nشَيْء\ns͡hayʾ\nthing\n\n\nقَمَر\nqamar\nmoon\n\n\n\n\n\n\nFeminine noun\nTranscription\nMeaning\n\n\n\n\nشَجَرَة\ns͡hajarah\ntree\n\n\nمَدْرَسَة\nmadrasah\nschool\n\n\nغُرْفَة\ng͡hurfah\nroom\n\n\nمَدِينَة\nmadīnah\ncity\n\n\nشَمْس\ns͡hams\nsun\n\n\n\nAgain, we see that feminine nouns usually end with the feminine marker ة. شَمْس s͡hams « a sun » is an exception, like أُمّ « mother », in that it is feminine but it does not end with a feminine marker.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The gender of nouns</span>"
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The gender of nouns</span>"
     ]
   },
   {
     "objectID": "content/gender.html#body-parts",
     "href": "content/gender.html#body-parts",
-    "title": "8  The gender of nouns",
-    "section": "8.4 Body parts",
-    "text": "8.4 Body parts\nMost nouns that refer to body parts that come in pairs or more will be feminine even if they don’t end with a feminine marker. They are exceptions like شَمْس « a sun » and أُمّ « a mother ». Here are some of these nouns:\n\n\n\nFeminine noun\nTranscription\nMeaning\n\n\n\n\nيَد\nyad\nhand\n\n\nعَيْن\nɛayn\neye\n\n\nأُذُن\nud͡hun\near\n\n\nسِنّ\nsinn\ntooth",
+    "title": "7  The gender of nouns",
+    "section": "7.4 Body parts",
+    "text": "7.4 Body parts\nMost nouns that refer to body parts that come in pairs or more will be feminine even if they don’t end with a feminine marker. They are exceptions like شَمْس « a sun » and أُمّ « a mother ». Here are some of these nouns:\n\n\n\nFeminine noun\nTranscription\nMeaning\n\n\n\n\nيَد\nyad\nhand\n\n\nعَيْن\nɛayn\neye\n\n\nأُذُن\nud͡hun\near\n\n\nسِنّ\nsinn\ntooth",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The gender of nouns</span>"
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The gender of nouns</span>"
     ]
   },
   {
     "objectID": "content/gender.html#masculine-nouns-with-ة",
     "href": "content/gender.html#masculine-nouns-with-ة",
-    "title": "8  The gender of nouns",
-    "section": "8.5 Masculine nouns with ة",
-    "text": "8.5 Masculine nouns with ة\nThere are a small number of nouns that have ة but are masculine. خَلِيفَة k͡halīfah « caliph » is the only such commonly used common noun.",
+    "title": "7  The gender of nouns",
+    "section": "7.5 Masculine nouns with ة",
+    "text": "7.5 Masculine nouns with ة\nThere are a small number of nouns that have ة but are masculine. خَلِيفَة k͡halīfah « caliph » is the only such commonly used common noun.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The gender of nouns</span>"
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The gender of nouns</span>"
     ]
   },
   {
     "objectID": "content/gender.html#example-sentences",
     "href": "content/gender.html#example-sentences",
-    "title": "8  The gender of nouns",
-    "section": "8.6 Example sentences",
-    "text": "8.6 Example sentences\nHere are some example sentences with masculine and feminine nouns:\nThe man is a father.\nThe son is a companion.\nThe mother is a woman.\nThe daughter is a student.\nThe school is a building.\nThe pen is a thing.",
+    "title": "7  The gender of nouns",
+    "section": "7.6 Example sentences",
+    "text": "7.6 Example sentences\nHere are some example sentences with masculine and feminine nouns:\nThe man is a father.\nThe son is a companion.\nThe mother is a woman.\nThe daughter is a student.\nThe school is a building.\nThe pen is a thing.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The gender of nouns</span>"
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The gender of nouns</span>"
     ]
   },
   {
     "objectID": "content/gender.html#vocabulary",
     "href": "content/gender.html#vocabulary",
-    "title": "8  The gender of nouns",
-    "section": "8.7 Vocabulary",
-    "text": "8.7 Vocabulary",
+    "title": "7  The gender of nouns",
+    "section": "7.7 Vocabulary",
+    "text": "7.7 Vocabulary",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The gender of nouns</span>"
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The gender of nouns</span>"
     ]
   },
   {
     "objectID": "content/gender.html#usage-notes",
     "href": "content/gender.html#usage-notes",
-    "title": "8  The gender of nouns",
-    "section": "8.8 Usage notes",
-    "text": "8.8 Usage notes\n\n« boy » and « girl »\nThe classical word for « boy » is غُلَام g͡hulām. And the classical word for « girl » is جَارِيَة jāriyah. But these tend to not be used much nowadays with these meanings.\nInstead, وَلد walad is often used for « boy ». And بِنْت bint is used for « girl ».\nHowever, وَلد walad (while being a grammatically masculine noun) technically means « offspring » (of any physical gender). And بِنْت bint technically means « daughter ». But there is no problem with using them with the meanings of « boy » and « girl » respectively.",
+    "title": "7  The gender of nouns",
+    "section": "7.8 Usage notes",
+    "text": "7.8 Usage notes\n\n« boy » and « girl »\nThe classical word for « boy » is غُلَام g͡hulām. And the classical word for « girl » is جَارِيَة jāriyah. But these tend to not be used much nowadays with these meanings.\nInstead, وَلد walad is often used for « boy ». And بِنْت bint is used for « girl ».\nHowever, وَلد walad (while being a grammatically masculine noun) technically means « offspring » (of any physical gender). And بِنْت bint technically means « daughter ». But there is no problem with using them with the meanings of « boy » and « girl » respectively.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The gender of nouns</span>"
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The gender of nouns</span>"
     ]
   },
   {
     "objectID": "content/gender.html#exercises",
     "href": "content/gender.html#exercises",
-    "title": "8  The gender of nouns",
-    "section": "8.9 Exercises",
-    "text": "8.9 Exercises",
+    "title": "7  The gender of nouns",
+    "section": "7.9 Exercises",
+    "text": "7.9 Exercises",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The gender of nouns</span>"
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The gender of nouns</span>"
     ]
   },
   {
     "objectID": "content/madi.html",
     "href": "content/madi.html",
-    "title": "9  The sc verb and the verbal sentence",
+    "title": "8  The sc verb and the verbal sentence",
     "section": "",
-    "text": "9.1 The example root فعل\nArabic has two main forms of verbs:\nIn this chapter we will study the sc verb. sc stands for suffix-conjugated. We will see, if Allah wills, that the sc verb is conjugated (i.e. modified for different doers) by adding suffixes to it.\nArabic verbs are formed from roots. A root is a sequence of (usually) three letters.  Here are examples of some sc verbs and the roots from which they are formed:\nAs you can see, an sc verb is formed by giving a ◌َ to the first and third letter of the root. The middle letter’s vowel is variable. It may have either a ◌َ, ◌ِ, or ◌ُ, depending on the verb. ◌َ is most common and ◌ُ is the least common.\nThe root فعل forms the sc verb فَعَلَ faɛala « to do ». But, in Arabic grammar studies, this root is also used as a example root to show different patterns of words. So we can say that a sc verb can occur in the فَعَلَ, فَعِلَ, and فَعُلَ patterns.",
+    "text": "8.1 The example root فعل\nArabic has two main forms of verbs:\nIn this chapter we will study the sc verb. sc stands for suffix-conjugated. We will see, if Allah wills, that the sc verb is conjugated (i.e. modified for different doers) by adding suffixes to it.\nArabic verbs are formed from roots. A root is a sequence of (usually) three letters.  Here are examples of some sc verbs and the roots from which they are formed:\nAs you can see, an sc verb is formed by giving a ◌َ to the first and third letter of the root. The middle letter’s vowel is variable. It may have either a ◌َ, ◌ِ, or ◌ُ, depending on the verb. ◌َ is most common and ◌ُ is the least common.\nThe root فعل forms the sc verb فَعَلَ faɛala « to do ». But, in Arabic grammar studies, this root is also used as a example root to show different patterns of words. So we can say that a sc verb can occur in the فَعَلَ, فَعِلَ, and فَعُلَ patterns.",
     "crumbs": [
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
     ]
   },
   {
     "objectID": "content/madi.html#tense-of-the-sc-verb",
     "href": "content/madi.html#tense-of-the-sc-verb",
-    "title": "9  The sc verb and the verbal sentence",
-    "section": "9.2 Tense of the sc verb",
-    "text": "9.2 Tense of the sc verb\nIn the table above, because the sc verbs occurred by themselves, outside a sentence, we translated them in English using the neutral « to » form. For example: ذَهَبَ « to go ».\nBut in a sentence, a sc verb will express a tense. Tense is a concept that tells us the time of the occurrence of the verb: past, present or future.\nTense in Arabic is more flexible than in English. But for now, we can state that the sc verb is usually used to express the past tense. So ذَهَبَ in a sentence will usually be used to express « went ».",
+    "title": "8  The sc verb and the verbal sentence",
+    "section": "8.2 Tense of the sc verb",
+    "text": "8.2 Tense of the sc verb\nIn the table above, because the sc verbs occurred by themselves, outside a sentence, we translated them in English using the neutral « to » form. For example: ذَهَبَ « to go ».\nBut in a sentence, a sc verb will express a tense. Tense is a concept that tells us the time of the occurrence of the verb: past, present or future.\nTense in Arabic is more flexible than in English. But for now, we can state that the sc verb is usually used to express the past tense. So ذَهَبَ in a sentence will usually be used to express « went ».",
     "crumbs": [
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
     ]
   },
   {
     "objectID": "content/madi.html#the-verbal-sentence",
     "href": "content/madi.html#the-verbal-sentence",
-    "title": "9  The sc verb and the verbal sentence",
-    "section": "9.3 The verbal sentence",
-    "text": "9.3 The verbal sentence\nRemember from Chapter 4 that there are two types of sentences in Arabic:\n\nThe nounal sentence\nThe verbal sentence\n\nWe have already studied the nounal sentence. In this chapter we will study the verbal sentence.\nThe verbal sentence consists of two main parts:\n\nThe verb\nIts doer\n\nHere is an example of a verbal sentence:\n\nذَهَبَ الرَّجُلُ\nd͡hahaba ‑rrajulu\n« The man went. »\n\nFigure 9.1 depicts the parts of this verbal sentence.\n\n\n\n\n\n\nFigure 9.1\n\n\n\n\n9.3.1 Rules of the verbal sentence\nWord order: In English, the doer comes first and then the verb comes. In Arabic, the verb shall come first and its doer will come after it. This order is fixed and is not flexible. In example () above, we see that the verb ذَهَبَ « went » came before its doer الرَّجُلُ « the man ».\nCase of the doer: The doer of a verb shall be in the u-case. In example () above, we see that the doer الرَّجُلُ « the man » is in the u-case.",
+    "title": "8  The sc verb and the verbal sentence",
+    "section": "8.3 The verbal sentence",
+    "text": "8.3 The verbal sentence\nRemember from Chapter 4 that there are two types of sentences in Arabic:\n\nThe nounal sentence\nThe verbal sentence\n\nWe have already studied the nounal sentence. In this chapter we will study the verbal sentence.\nThe verbal sentence consists of two main parts:\n\nThe verb\nIts doer\n\nHere is an example of a verbal sentence:\n\nذَهَبَ الرَّجُلُ\nd͡hahaba ‑rrajulu\n« The man went. »\n\nFigure 8.1 depicts the parts of this verbal sentence.\n\n\n\n\n\n\nFigure 8.1\n\n\n\n\n8.3.1 Rules of the verbal sentence\nWord order: In English, the doer comes first and then the verb comes. In Arabic, the verb shall come first and its doer will come after it. This order is fixed and is not flexible. In example () above, we see that the verb ذَهَبَ « went » came before its doer الرَّجُلُ « the man ».\nCase of the doer: The doer of a verb shall be in the u-case. In example () above, we see that the doer الرَّجُلُ « the man » is in the u-case.",
     "crumbs": [
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
     ]
   },
   {
     "objectID": "content/madi.html#the-sc-verb-with-a-feminine-doer",
     "href": "content/madi.html#the-sc-verb-with-a-feminine-doer",
-    "title": "9  The sc verb and the verbal sentence",
-    "section": "9.4 The sc verb with a feminine doer",
-    "text": "9.4 The sc verb with a feminine doer\nIn example () above, the doer الرَّجُلُ « the man » was a masculine noun.\nIf the doer is a feminine noun, then a تْ is suffixed to the sc verb. For example:\n\nذَهَبَــتْ طَالِبَةٌ\nd͡hahabat ṭālibatun\n« A (female) student went. »\n\nIf the doer begins with a connecting hamzah, then this ت is given a helper i vowel in order to connect it over the connecting hamzah. For example:\n\nذَهَبَـتِ الطَّالِبَةُ\nd͡hahabati ‑ṭṭālibatu\n« The (female) student went. »\nكَتَبَـتِ امْرَأَةٌ\nkatabati ‑mraʾatun\n« A woman wrote. »\n\nThis ت, which is appended to the sc verb when its doer is feminine, is a feminine marker, like ة which is appended to nouns to make them feminine.",
+    "title": "8  The sc verb and the verbal sentence",
+    "section": "8.4 The sc verb with a feminine doer",
+    "text": "8.4 The sc verb with a feminine doer\nIn example () above, the doer الرَّجُلُ « the man » was a masculine noun.\nIf the doer is a feminine noun, then a تْ is suffixed to the sc verb. For example:\n\nذَهَبَــتْ طَالِبَةٌ\nd͡hahabat ṭālibatun\n« A (female) student went. »\n\nIf the doer begins with a connecting hamzah, then this ت is given a helper i vowel in order to connect it over the connecting hamzah. For example:\n\nذَهَبَـتِ الطَّالِبَةُ\nd͡hahabati ‑ṭṭālibatu\n« The (female) student went. »\nكَتَبَـتِ امْرَأَةٌ\nkatabati ‑mraʾatun\n« A woman wrote. »\n\nThis ت, which is appended to the sc verb when its doer is feminine, is a feminine marker, like ة which is appended to nouns to make them feminine.",
     "crumbs": [
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
     ]
   },
   {
     "objectID": "content/madi.html#sec-stative-verbs",
     "href": "content/madi.html#sec-stative-verbs",
-    "title": "9  The sc verb and the verbal sentence",
-    "section": "9.5 Stative verbs",
-    "text": "9.5 Stative verbs\nArabic is a very strongly verbal language. Some meanings which are expressed in English with adjectives are often (but not always) expressed in Arabic with verbs. For example:\n\nكَبُرَ زَيْدٌ\nkabura zaydun\n« Zayd was/became big. »\n\nWe will call such verbs stative verbs because they express a state.",
+    "title": "8  The sc verb and the verbal sentence",
+    "section": "8.5 Stative verbs",
+    "text": "8.5 Stative verbs\nArabic is a very strongly verbal language. Some meanings which are expressed in English with adjectives are often (but not always) expressed in Arabic with verbs. For example:\n\nكَبُرَ زَيْدٌ\nkabura zaydun\n« Zayd was/became big. »\n\nWe will call such verbs stative verbs because they express a state.",
     "crumbs": [
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
     ]
   },
   {
     "objectID": "content/madi.html#negating-the-sc-verb",
     "href": "content/madi.html#negating-the-sc-verb",
-    "title": "9  The sc verb and the verbal sentence",
-    "section": "9.6 Negating the sc verb",
-    "text": "9.6 Negating the sc verb\nIn order to negate the sc verb, We will put مَا « not » directly before it. Example:\n\nمَا كَتَبَ الرَّجُلُ\nmā kataba ‑rrajulu\n« The man did not write. »\n\nIn ?sec-mudarie-0case, we will learn, if Allah wills, that the particle لَمْ and the pc-ø verb can also be used to negate the meaning of the sc verb.",
+    "title": "8  The sc verb and the verbal sentence",
+    "section": "8.6 Negating the sc verb",
+    "text": "8.6 Negating the sc verb\nIn order to negate the sc verb, We will put مَا « not » directly before it. Example:\n\nمَا كَتَبَ الرَّجُلُ\nmā kataba ‑rrajulu\n« The man did not write. »\n\nIn ?sec-mudarie-0case, we will learn, if Allah wills, that the particle لَمْ and the pc-ø verb can also be used to negate the meaning of the sc verb.",
     "crumbs": [
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
     ]
   },
   {
     "objectID": "content/madi.html#قد",
     "href": "content/madi.html#قد",
-    "title": "9  The sc verb and the verbal sentence",
-    "section": "9.7 قَدْ",
-    "text": "9.7 قَدْ\nTe particle قَدْ can be placed before the sc verb to emphasize that the action of the verb has already occurred. Or that it occurred only recently. For example:\n\nقَدْ ذَهَبَ زَيْدٌ\nqad d͡hahaba zaydun\n« Zayd has already gone » or\n« Zayd has just gone. »",
+    "title": "8  The sc verb and the verbal sentence",
+    "section": "8.7 قَدْ",
+    "text": "8.7 قَدْ\nTe particle قَدْ can be placed before the sc verb to emphasize that the action of the verb has already occurred. Or that it occurred only recently. For example:\n\nقَدْ ذَهَبَ زَيْدٌ\nqad d͡hahaba zaydun\n« Zayd has already gone » or\n« Zayd has just gone. »",
     "crumbs": [
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
     ]
   },
   {
     "objectID": "content/madi.html#vocabulary",
     "href": "content/madi.html#vocabulary",
-    "title": "9  The sc verb and the verbal sentence",
-    "section": "9.8 Vocabulary",
-    "text": "9.8 Vocabulary\nRoots are shown in parantheses. Hamzah in a root will typically be shown on an alif, for example: (قرأ). FIXME: replace with angle brackets ⟨ and ⟩ and use filter.\nThe meanings given are approximate and sometimes the verb may have a somewhat different meaning depending on context.\n\n(فعل) فَعَلَ ◌َ\n\nto do, act\n\n(ذهب) ذَهَبَ ◌َ\n\nto go\n\n(كتب) كَتَبَ ◌ُ\n\nto write\n\n(قرأ) قَرَأَ ◌َ\n\nto read\n\n(جلس) جَلَسَ ◌ِ\n\nto sit\n\n(عمل) عَمِلَ ◌َ\n\nto work\n\n(كبر) كَبُرَ ◌ُ\n\nto be/become big",
+    "title": "8  The sc verb and the verbal sentence",
+    "section": "8.8 Vocabulary",
+    "text": "8.8 Vocabulary\nRoots are shown in parantheses. Hamzah in a root will typically be shown on an alif, for example: (قرأ). FIXME: replace with angle brackets ⟨ and ⟩ and use filter.\nThe meanings given are approximate and sometimes the verb may have a somewhat different meaning depending on context.\n\n(فعل) فَعَلَ ◌َ\n\nto do, act\n\n(ذهب) ذَهَبَ ◌َ\n\nto go\n\n(كتب) كَتَبَ ◌ُ\n\nto write\n\n(قرأ) قَرَأَ ◌َ\n\nto read\n\n(جلس) جَلَسَ ◌ِ\n\nto sit\n\n(عمل) عَمِلَ ◌َ\n\nto work\n\n(كبر) كَبُرَ ◌ُ\n\nto be/become big",
     "crumbs": [
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>The [sc]{.smallcaps} verb and the verbal sentence</span>"
     ]
   },
   {
     "objectID": "content/mafulb.html",
     "href": "content/mafulb.html",
-    "title": "10  The direct object of the verb",
+    "title": "9  The direct object of the verb",
     "section": "",
-    "text": "10.1 The direct object\nConsider the following verbal sentence:\nThis is a correct and complete sentence because: it has the two required parts of the verbal sentence:\nAnd in many situations this sentence may work well. But in some situations, the listener might be left wondering, “What did the man read?” So, in such situations, it may be well to provide an object for the verb.\nAn object is a noun that denotes a person or thing which the verb acted on. There are two types of objects:\nWe will study the direct object in this chapter, if Allah wills.\nHere is the above sentence with a direct object:\nIn example () above, كِتَابًا kitāban « a book » is the direct object of the verb قَرَأَ.",
+    "text": "9.1 The direct object\nConsider the following verbal sentence:\nThis is a correct and complete sentence because: it has the two required parts of the verbal sentence:\nAnd in many situations this sentence may work well. But in some situations, the listener might be left wondering, “What did the man read?” So, in such situations, it may be well to provide an object for the verb.\nAn object is a noun that denotes a person or thing which the verb acted on. There are two types of objects:\nWe will study the direct object in this chapter, if Allah wills.\nHere is the above sentence with a direct object:\nIn example () above, كِتَابًا kitāban « a book » is the direct object of the verb قَرَأَ.",
     "crumbs": [
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>The direct object of the verb</span>"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>The direct object of the verb</span>"
     ]
   },
   {
     "objectID": "content/mafulb.html#the-direct-object",
     "href": "content/mafulb.html#the-direct-object",
-    "title": "10  The direct object of the verb",
+    "title": "9  The direct object of the verb",
     "section": "",
-    "text": "قَرَأَ الرَّجُلُ كِتَابًا\nqaraʾa ‑rrajulu kitāban\n« The man read a book. »\n\n\n\n10.1.1 Case of the direct object\nA direct object of a verb shall be in the a-case. In example () above, we see that the direct object كِتَابًا kitāban « a book » is in the a-case.\n\n\n10.1.2 Word order of a verbal sentence with a direct object\nThe word order of a direct object is flexible. It will usually occur after the verb and its doer. But for emphasis, it can occur before the verb. For example:\n\nكِتَابًا قَرَأَ الرَّجُلُ\nkitāban qaraʾa ‑rrajulu\n« [It was] a book [that] the man read. »\n\nThe direct object can even occur between the verb and its doer. This will usually, but not necessarily, happen when the direct object is definite and the doer is indefinite. For example:\n\nقَرَأَ الْكِتَابَ رَجُلٌ\nqaraʾa alkitāba rajulun\n« [It was] a man [that] read the book. »\n\nNote that in all cases, the word order of the verb occurring before its doer is preserved.",
+    "text": "قَرَأَ الرَّجُلُ كِتَابًا\nqaraʾa ‑rrajulu kitāban\n« The man read a book. »\n\n\n\n9.1.1 Case of the direct object\nA direct object of a verb shall be in the a-case. In example () above, we see that the direct object كِتَابًا kitāban « a book » is in the a-case.\n\n\n9.1.2 Word order of a verbal sentence with a direct object\nThe word order of a direct object is flexible. It will usually occur after the verb and its doer. But for emphasis, it can occur before the verb. For example:\n\nكِتَابًا قَرَأَ الرَّجُلُ\nkitāban qaraʾa ‑rrajulu\n« [It was] a book [that] the man read. »\n\nThe direct object can even occur between the verb and its doer. This will usually, but not necessarily, happen when the direct object is definite and the doer is indefinite. For example:\n\nقَرَأَ الْكِتَابَ رَجُلٌ\nqaraʾa alkitāba rajulun\n« [It was] a man [that] read the book. »\n\nNote that in all cases, the word order of the verb occurring before its doer is preserved.",
     "crumbs": [
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>The direct object of the verb</span>"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>The direct object of the verb</span>"
     ]
   },
   {
     "objectID": "content/mafulb.html#the-verbal-sentence-with-both-a-direct-object-and-an-indirect-object",
     "href": "content/mafulb.html#the-verbal-sentence-with-both-a-direct-object-and-an-indirect-object",
-    "title": "10  The direct object of the verb",
-    "section": "10.2 The Verbal sentence with both a direct object and an indirect object",
-    "text": "10.2 The Verbal sentence with both a direct object and an indirect object",
+    "title": "9  The direct object of the verb",
+    "section": "9.2 The Verbal sentence with both a direct object and an indirect object",
+    "text": "9.2 The Verbal sentence with both a direct object and an indirect object",
     "crumbs": [
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>The direct object of the verb</span>"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>The direct object of the verb</span>"
     ]
   },
   {
     "objectID": "content/mafulb.html#the-verbal-sentence-with-two-direct-objects",
     "href": "content/mafulb.html#the-verbal-sentence-with-two-direct-objects",
-    "title": "10  The direct object of the verb",
-    "section": "10.3 The Verbal sentence with two direct objects",
-    "text": "10.3 The Verbal sentence with two direct objects",
+    "title": "9  The direct object of the verb",
+    "section": "9.3 The Verbal sentence with two direct objects",
+    "text": "9.3 The Verbal sentence with two direct objects",
     "crumbs": [
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>The direct object of the verb</span>"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>The direct object of the verb</span>"
     ]
   },
   {
     "objectID": "content/indir_mafulb.html",
     "href": "content/indir_mafulb.html",
-    "title": "11  The indirect object of the verb",
+    "title": "10  The indirect object of the verb",
     "section": "",
-    "text": "11.1 Both direct and indirect\nSome verbs don’t take a direct object but may take an indirect object. An indirect object is a object that is acted upon by the verb only by means of a preposition.\nHere is an example of an indirect object:\nIn example (1) above, the verb نَظَرَ « looked » takes الْقَمَر « the moon » as an indirect object, by means of the preposition إِلَى.\nNote that the indirect object الْقَمَر is in the i-case because of the preposition. Also note that the preposition إِلَى is translated as « at » instead of its usual meaning of « to ». Therefore, the translation of the preposition of an indirect object may vary depending on the verb.\nHere is another example of an indirect object:\nIn example (2) above, the verb خَرَجَ « left » takes الْبَيْت « the house » as an indirect object, by means of the preposition مِنْ. Note that in this case, we chose not to translate the preposition. This is because « to leave » in English can take a direct object.\nSuch is often the case: that a verb will take an indirect object in Arabic, but its equivalent in English may take a direct object. And vice versa: that a verb will take an direct object in Arabic, but its equivalent in English may take a indirect object.\nSome verbs can take both a direct object and an indirect object. For example,\nIn example (3) above, the verb سَأَلَ « asked » takes الرَّجُلَ « the man » as a direct object. And it takes أَمْر « a matter » as an indirect object by means of the preposition عَنْ, which is here translated as « about ».",
+    "text": "10.1 Both direct and indirect\nSome verbs don’t take a direct object but may take an indirect object. An indirect object is a object that is acted upon by the verb only by means of a preposition.\nHere is an example of an indirect object:\nIn example (1) above, the verb نَظَرَ « looked » takes الْقَمَر « the moon » as an indirect object, by means of the preposition إِلَى.\nNote that the indirect object الْقَمَر is in the i-case because of the preposition. Also note that the preposition إِلَى is translated as « at » instead of its usual meaning of « to ». Therefore, the translation of the preposition of an indirect object may vary depending on the verb.\nHere is another example of an indirect object:\nIn example (2) above, the verb خَرَجَ « left » takes الْبَيْت « the house » as an indirect object, by means of the preposition مِنْ. Note that in this case, we chose not to translate the preposition. This is because « to leave » in English can take a direct object.\nSuch is often the case: that a verb will take an indirect object in Arabic, but its equivalent in English may take a direct object. And vice versa: that a verb will take an direct object in Arabic, but its equivalent in English may take a indirect object.\nSome verbs can take both a direct object and an indirect object. For example,\nIn example (3) above, the verb سَأَلَ « asked » takes الرَّجُلَ « the man » as a direct object. And it takes أَمْر « a matter » as an indirect object by means of the preposition عَنْ, which is here translated as « about ».",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The indirect object of the verb</span>"
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>The indirect object of the verb</span>"
     ]
   },
   {
     "objectID": "content/indir_mafulb.html#both-direct-and-indirect",
     "href": "content/indir_mafulb.html#both-direct-and-indirect",
-    "title": "11  The indirect object of the verb",
+    "title": "10  The indirect object of the verb",
     "section": "",
-    "text": "سَأَلَ الرَّجُلُ الْإِمَامَ عَنْ أَمْرٍ\nsaʾala ‑rrajulu ‑lʾimāma ɛan ʾamrin\n« The man asked the imam about a matter. »\n\n\n\n11.1.1 Dropping the direct object or the indirect object or both\nWhen a verb takes both a direct object and an indirect object, it is usually permissible to drop one or both of them, depending on context. So we can say:\n\nسَأَلَ الرَّجُلُ الْإِمَامَ\nsaʾala ‑rrajulu ‑lʾimāma\n« The man asked the imam. »\nسَأَلَ الرَّجُلُ عَنْ أَمْرٍ\nsaʾala ‑rrajulu ɛan ʾamrin\n« The man asked about a matter. »\nسَأَلَ الرَّجُلُ\nsaʾala ‑rrajulu\n« The man asked. »",
+    "text": "سَأَلَ الرَّجُلُ الْإِمَامَ عَنْ أَمْرٍ\nsaʾala ‑rrajulu ‑lʾimāma ɛan ʾamrin\n« The man asked the imam about a matter. »\n\n\n\n10.1.1 Dropping the direct object or the indirect object or both\nWhen a verb takes both a direct object and an indirect object, it is usually permissible to drop one or both of them, depending on context. So we can say:\n\nسَأَلَ الرَّجُلُ الْإِمَامَ\nsaʾala ‑rrajulu ‑lʾimāma\n« The man asked the imam. »\nسَأَلَ الرَّجُلُ عَنْ أَمْرٍ\nsaʾala ‑rrajulu ɛan ʾamrin\n« The man asked about a matter. »\nسَأَلَ الرَّجُلُ\nsaʾala ‑rrajulu\n« The man asked. »",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The indirect object of the verb</span>"
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>The indirect object of the verb</span>"
     ]
   },
   {
     "objectID": "content/indir_mafulb.html#word-order",
     "href": "content/indir_mafulb.html#word-order",
-    "title": "11  The indirect object of the verb",
-    "section": "11.2 Word order",
-    "text": "11.2 Word order\nRemember from Section 10.1.2 that the word order of a direct object is flexible. The same is true of an indirect object. In fact, that the word order of a indirect object is especially flexible.\nHere are some examples of indirect objects in different locations in their sentences:\n\nإِلَى الْقَمَرِ نَظَرَ الرَّجُلُ\nila ‑lqamari naḍ͡hara ‑rrajulu\n« at the moon, the man looked. »\nنَظَرَ إِلَى الْقَمَرِ رَجُلٌ\nnaḍ͡hara ila ‑lqamari rajulun\n« A man looked at the moon. »\n\nHere is another example:\n\nغَفَرَ اللهُ لِلرَّجُلِ الذَّنْبَ\ng͡hafara ‑llāhu lirrajuli ‑d͡hd͡hanba\n« Allah forgave the man the sin. »\n\nIn example (7) above, the verb غَفَرَ « forgave » takes الذَّنْب « the sin » as a direct object. And it takes الرَّجُلَ « the man » as an indirect object by means of the preposition لِ. (In English, however, we have translated them both as direct objects.)\nIn this sentence, the preposition and the indirect object occurred before the direct object, which is permissible. Note, however, that the preposition has to be directly before the direct object and may not be separated from it.",
+    "title": "10  The indirect object of the verb",
+    "section": "10.2 Word order",
+    "text": "10.2 Word order\nRemember from Section 9.1.2 that the word order of a direct object is flexible. The same is true of an indirect object. In fact, that the word order of a indirect object is especially flexible.\nHere are some examples of indirect objects in different locations in their sentences:\n\nإِلَى الْقَمَرِ نَظَرَ الرَّجُلُ\nila ‑lqamari naḍ͡hara ‑rrajulu\n« at the moon, the man looked. »\nنَظَرَ إِلَى الْقَمَرِ رَجُلٌ\nnaḍ͡hara ila ‑lqamari rajulun\n« A man looked at the moon. »\n\nHere is another example:\n\nغَفَرَ اللهُ لِلرَّجُلِ الذَّنْبَ\ng͡hafara ‑llāhu lirrajuli ‑d͡hd͡hanba\n« Allah forgave the man the sin. »\n\nIn example (7) above, the verb غَفَرَ « forgave » takes الذَّنْب « the sin » as a direct object. And it takes الرَّجُلَ « the man » as an indirect object by means of the preposition لِ. (In English, however, we have translated them both as direct objects.)\nIn this sentence, the preposition and the indirect object occurred before the direct object, which is permissible. Note, however, that the preposition has to be directly before the direct object and may not be separated from it.",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The indirect object of the verb</span>"
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>The indirect object of the verb</span>"
     ]
   },
   {
     "objectID": "content/indir_mafulb.html#variable-prepositions-for-the-indirect-object",
     "href": "content/indir_mafulb.html#variable-prepositions-for-the-indirect-object",
-    "title": "11  The indirect object of the verb",
-    "section": "11.3 Variable prepositions for the indirect object",
-    "text": "11.3 Variable prepositions for the indirect object\nSome verbs allow multiple prepositions before an indirect object for the same meaning. For example, the verb قَرُبَ « to be near » can take either مِنْ or إِلى:\n\nقَرُبَ الْكَلْبُ مِنَ الرَّجُلِ\nqaruba ‑lkalbu mina ‑rrajuli\n« The dog was near from the man. »\nقَرُبَ الْكَلْبُ إِلَى الرَّجُلِ\nqaruba ‑lkalbu ʾila ‑rrajuli\n« The dog was near to the man. »\n\nSome verbs allow different prepositions but with different meanings. For example:\n\nغَضِبَ الرَّجُلُ عَلَى الِابْنِ\ng͡had̤͡hiba ‑rrajulu ɛala li‑bni\n« The man was angry with the son. »\nغَضِبَ الرَّجُلُ لِــلِابْنِ\ng͡had̤͡hiba ‑rrajulu lili‑bni\n« The man was angry on account of the son. »\nغَضِبَ الرَّجُلُ فِي اللهِ\ng͡had̤͡hiba ‑rrajulu fi ‑llāhi\n« The man was angry for the sake of Allah. »",
+    "title": "10  The indirect object of the verb",
+    "section": "10.3 Variable prepositions for the indirect object",
+    "text": "10.3 Variable prepositions for the indirect object\nSome verbs allow multiple prepositions before an indirect object for the same meaning. For example, the verb قَرُبَ « to be near » can take either مِنْ or إِلى:\n\nقَرُبَ الْكَلْبُ مِنَ الرَّجُلِ\nqaruba ‑lkalbu mina ‑rrajuli\n« The dog was near from the man. »\nقَرُبَ الْكَلْبُ إِلَى الرَّجُلِ\nqaruba ‑lkalbu ʾila ‑rrajuli\n« The dog was near to the man. »\n\nSome verbs allow different prepositions but with different meanings. For example:\n\nغَضِبَ الرَّجُلُ عَلَى الِابْنِ\ng͡had̤͡hiba ‑rrajulu ɛala li‑bni\n« The man was angry with the son. »\nغَضِبَ الرَّجُلُ لِــلِابْنِ\ng͡had̤͡hiba ‑rrajulu lili‑bni\n« The man was angry on account of the son. »\nغَضِبَ الرَّجُلُ فِي اللهِ\ng͡had̤͡hiba ‑rrajulu fi ‑llāhi\n« The man was angry for the sake of Allah. »",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The indirect object of the verb</span>"
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>The indirect object of the verb</span>"
     ]
   },
   {
     "objectID": "content/indir_mafulb.html#optionally-making-an-object-a-direct-object-or-an-indirect-objects",
     "href": "content/indir_mafulb.html#optionally-making-an-object-a-direct-object-or-an-indirect-objects",
-    "title": "11  The indirect object of the verb",
-    "section": "11.4 Optionally making an object a direct object or an indirect objects",
-    "text": "11.4 Optionally making an object a direct object or an indirect objects\nSome verbs allow a object to be optionally either a direct objects or a indirect object. For example, we have already seen in example (1) above that the verb نَظَرَ « to look » usually takes the preposition إِلَىٰ. However, it may optionally take a direct object for a near similar meaning.\n\nنَظَرَ الرَّجُلُ الْقَمَرَ\nnaḍ͡hara ‑rrajulu ‑lqamara\n« The man viewed the moon. »",
+    "title": "10  The indirect object of the verb",
+    "section": "10.4 Optionally making an object a direct object or an indirect objects",
+    "text": "10.4 Optionally making an object a direct object or an indirect objects\nSome verbs allow a object to be optionally either a direct objects or a indirect object. For example, we have already seen in example (1) above that the verb نَظَرَ « to look » usually takes the preposition إِلَىٰ. However, it may optionally take a direct object for a near similar meaning.\n\nنَظَرَ الرَّجُلُ الْقَمَرَ\nnaḍ͡hara ‑rrajulu ‑lqamara\n« The man viewed the moon. »",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The indirect object of the verb</span>"
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>The indirect object of the verb</span>"
     ]
   },
   {
     "objectID": "content/indir_mafulb.html#prepostional-phrases-with-a-weak-link-to-the-verb",
     "href": "content/indir_mafulb.html#prepostional-phrases-with-a-weak-link-to-the-verb",
-    "title": "11  The indirect object of the verb",
-    "section": "11.5 Prepostional phrases with a weak link to the verb",
-    "text": "11.5 Prepostional phrases with a weak link to the verb\nSometimes a prepositional phrase does not have a strong meaningful connection with a verb. For example:\n\nقَرَأَ الرَّجُلُ فِي الْحَدِيقَةِ\nqaraʾa ‑rrajulu fi ‑lḥadīqati\n« The man read in the garden. »\n\nHere the prepositional phrase فِي الْحَدِيقَةِ fi ‑lḥadīqati « in the garden. » only denotes the place where the verb took place.\nSo here we may not call the prepositional phrase a indirect object per se. But in other respects, like word order, it will behave similar to indirect objects.",
+    "title": "10  The indirect object of the verb",
+    "section": "10.5 Prepostional phrases with a weak link to the verb",
+    "text": "10.5 Prepostional phrases with a weak link to the verb\nSometimes a prepositional phrase does not have a strong meaningful connection with a verb. For example:\n\nقَرَأَ الرَّجُلُ فِي الْحَدِيقَةِ\nqaraʾa ‑rrajulu fi ‑lḥadīqati\n« The man read in the garden. »\n\nHere the prepositional phrase فِي الْحَدِيقَةِ fi ‑lḥadīqati « in the garden. » only denotes the place where the verb took place.\nSo here we may not call the prepositional phrase a indirect object per se. But in other respects, like word order, it will behave similar to indirect objects.",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The indirect object of the verb</span>"
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>The indirect object of the verb</span>"
     ]
   },
   {
     "objectID": "content/adjective.html",
     "href": "content/adjective.html",
-    "title": "12  The adjective",
+    "title": "11  The adjective",
     "section": "",
-    "text": "12.1 The adjectival phrase\nHere are some examples of Arabic adjectives:\nIn Arabic, adjectives are a type of noun. So adjectives have the properties of a noun. The properties of a noun that we have learned so far are:\nHere is the adjective كَبِير kabīr « big » showing all three of the above properties:",
+    "text": "11.1 The adjectival phrase\nHere are some examples of Arabic adjectives:\nIn Arabic, adjectives are a type of noun. So adjectives have the properties of a noun. The properties of a noun that we have learned so far are:\nHere is the adjective كَبِير kabīr « big » showing all three of the above properties:",
     "crumbs": [
-      "<span class='chapter-number'>12</span>  <span class='chapter-title'>The adjective</span>"
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The adjective</span>"
     ]
   },
   {
     "objectID": "content/adjective.html#the-adjectival-phrase",
     "href": "content/adjective.html#the-adjectival-phrase",
-    "title": "12  The adjective",
+    "title": "11  The adjective",
     "section": "",
     "text": "An adjectival phrase for describing the info of a nounal sentence\nConsider the following example:\n\n« The house is a big building »\n\nThe portion « a big building » in example () above is an adjectival phrase in English. It consists of two parts:\n\nThe adjective: « big ».\nThe noun being described by the adjective: « building ».\n\nIn an English adjectival phrase, the adjective is placed before the noun being described. And a single « a » or « the » is added before the phrase to make it indefinite or definite, respectively.\nNow, let’s try to construct this adjectival phrase in Arabic:\n\nبِنَاءٌ كَبِيرٌ\nbināʾun kabīrun\n« a big building »\n\nAs you can see, in an Arabic adjectival phrase, the adjective is placed after the noun being described. And the adjective is required to match the noun it is describing in four properties:\n\nDefiniteness. The described noun بِنَاءٌ bināʾ « building » is indefinite. Therefore, the adjective كَبِيرٌ kabīr « big » is also indefinite.\nCase. The described noun بِنَاءٌ bināʾ « building » is in the u-case because it is the info of the sentence. Therefore, the adjective كَبِيرٌ kabīr « big » is also in the u-case.\nGender. Both the described noun and the adjective are masculine.\nNumber. Both the described noun and the adjective are singular.\n(We have only studied singular nouns so far.)\n\nConstructing the entire sentence in Arabic, we get:\n\nاَلْبَيْتُ بِنَاءٌ كَبِيرٌ\nalbaytu bināʾun kabīrun\n« The house is a big building »\n\n\n\nAn adjectival phrase within a prepositional phrase\nNow, let’s try to construct an adjectival phrase with modified properties.  Here is our target sentence:\n\n« The student is in the new school. »\n\nThe prepositional phrase is « in the new school. ». Without the adjective « new », we would say\n\nفِي الْمَدْرَسَةِ\nfi ‑lmadrasati\n« in the school »\n\nWe see that the described noun الْمَدْرَسَة almadrasah « the school » is definite, in the i-case, and feminine. So let’s add the adjective جَدِيد jadīd « new » after it, also in its definite, i-case, and feminine form. And we get:\n\nفِي الْمَدْرَسَةِ الْجَدِيدَةِ\nfi ‑lmadrasati ‑ljadīdati\n« in the new school »\n\n\n\nAn adjectival phrase for describing the subject of a nounal sentence\nIn example () اَلْبَيْتُ بِنَاءٌ كَبِيرٌ the adjective (كَبِيرٌ) was describing the info (بِنَاءٌ) of a nounal sentence in an adjectival phrase. In a similar way, an adjective may also describe the subject of a nounal sentence. Here is an example:\n\nاَلرَّجُلُ الطَّوِيلُ طَالِبٌ\narrujulu ‑ṭṭawīlu ṭālibun\n« The tall man is a student. »\n\nIn example () above, اَلرَّجُل « the man » is the subject of the nounal sentence, and طَالِبٌ « a student » is the info. And اَلرَّجُلُ الطَّوِيلُ « the tall man » is an adjectival phrase. The adjective الطَّوِيل occurs after the described noun اَلرَّجُل and matches the described noun in being:\n\ndefinite,\nin the u-case,\nmasculine, and\nsingular.",
     "crumbs": [
-      "<span class='chapter-number'>12</span>  <span class='chapter-title'>The adjective</span>"
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The adjective</span>"
     ]
   },
   {
     "objectID": "content/adjective.html#an-adjective-as-the-info-of-a-nounal-sentence",
     "href": "content/adjective.html#an-adjective-as-the-info-of-a-nounal-sentence",
-    "title": "12  The adjective",
-    "section": "12.2 An adjective as the info of a nounal sentence",
-    "text": "12.2 An adjective as the info of a nounal sentence\nBecause the adjective is a noun, it may occur by itself as the info of a sentence. For example:\n\n\nاَلْكِتَابُ ثَقِيلٌ\nalkitābu t͡haqīlun\n« The book is heavy. »\n\n\n\nالشَّجَرَةُ الطَّوِيلَةُ بَعِيدَةٌ\nas͡hs͡hajaratu ‑ṭṭawīlatu baɛīdatun\n« The tall tree is far. »\n\nIn example (8) above, الْكِتَاب « the book » is the subject, and ثَقِيلٌ « heavy » is the info.\nBecause the adjective ثَقِيل « heavy » is itself the info, and is not in an adjectival phrase, it does not technically need to match any described noun in the four properties (definiteness, case, gender, and number).\nBut the adjective info will typically match the subject in gender and number because that makes meaningful sense in the sentence. (الْكِتَاب « the book » is a singular masculine noun and can only be described by a masculine singular adjective.)\nAs regards its case, then the adjective ثَقِيل « heavy » is only in the u-case because the info of a nounal sentence, when a noun, is required to be in the u-case.\nAnd as for definiteness, then the indefinite adjective ثَقِيل is chosen instead of the definite الْثَقِيل because the desired meaning « the book is heavy » is closer in meaning to:\n\n« The book is a heavy [one]. »\n\nthan it is to:\n\n« The book is the heavy [one]. »\n\nSimilarly, in example (9) above, the adjective بَعِيدَةٌ is the info. It matches the subject الشَّجَرَة in number and gender. The adjective الطَّوِيلَةُ is not the info. It is describing the subject الشَّجَرَة in an adjectival phrase. So it is matching it in all four properties: being definite, in the u-case, feminine, and singular.",
+    "title": "11  The adjective",
+    "section": "11.2 An adjective as the info of a nounal sentence",
+    "text": "11.2 An adjective as the info of a nounal sentence\nBecause the adjective is a noun, it may occur by itself as the info of a sentence. For example:\n\n\nاَلْكِتَابُ ثَقِيلٌ\nalkitābu t͡haqīlun\n« The book is heavy. »\n\n\n\nالشَّجَرَةُ الطَّوِيلَةُ بَعِيدَةٌ\nas͡hs͡hajaratu ‑ṭṭawīlatu baɛīdatun\n« The tall tree is far. »\n\nIn example (8) above, الْكِتَاب « the book » is the subject, and ثَقِيلٌ « heavy » is the info.\nBecause the adjective ثَقِيل « heavy » is itself the info, and is not in an adjectival phrase, it does not technically need to match any described noun in the four properties (definiteness, case, gender, and number).\nBut the adjective info will typically match the subject in gender and number because that makes meaningful sense in the sentence. (الْكِتَاب « the book » is a singular masculine noun and can only be described by a masculine singular adjective.)\nAs regards its case, then the adjective ثَقِيل « heavy » is only in the u-case because the info of a nounal sentence, when a noun, is required to be in the u-case.\nAnd as for definiteness, then the indefinite adjective ثَقِيل is chosen instead of the definite الْثَقِيل because the desired meaning « the book is heavy » is closer in meaning to:\n\n« The book is a heavy [one]. »\n\nthan it is to:\n\n« The book is the heavy [one]. »\n\nSimilarly, in example (9) above, the adjective بَعِيدَةٌ is the info. It matches the subject الشَّجَرَة in number and gender. The adjective الطَّوِيلَةُ is not the info. It is describing the subject الشَّجَرَة in an adjectival phrase. So it is matching it in all four properties: being definite, in the u-case, feminine, and singular.",
     "crumbs": [
-      "<span class='chapter-number'>12</span>  <span class='chapter-title'>The adjective</span>"
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The adjective</span>"
     ]
   },
   {
     "objectID": "content/adjective.html#vocabulary",
     "href": "content/adjective.html#vocabulary",
-    "title": "12  The adjective",
-    "section": "12.3 Vocabulary",
-    "text": "12.3 Vocabulary\n\nحَسَن\n\ngood, beautiful\n\nطَيِّب\n\ngood, pure\n\nجَمِيل\n\nbeautiful, fine\n\nسَهْل\n\neasy\n\nصَعْب\n\ndifficult\n\nيَسِير\n\neasy\n\nعَسِير\n\ndifficult",
+    "title": "11  The adjective",
+    "section": "11.3 Vocabulary",
+    "text": "11.3 Vocabulary\n\nحَسَن\n\ngood, beautiful\n\nطَيِّب\n\ngood, pure\n\nجَمِيل\n\nbeautiful, fine\n\nسَهْل\n\neasy\n\nصَعْب\n\ndifficult\n\nيَسِير\n\neasy\n\nعَسِير\n\ndifficult",
     "crumbs": [
-      "<span class='chapter-number'>12</span>  <span class='chapter-title'>The adjective</span>"
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The adjective</span>"
     ]
   },
   {
     "objectID": "content/adjective.html#usage-notes",
     "href": "content/adjective.html#usage-notes",
-    "title": "12  The adjective",
-    "section": "12.4 Usage notes",
-    "text": "12.4 Usage notes\n\nحَسَن and طَيِّب\nArabic has two common adjectives for « good »:\n\nحَسَن ḥasan\nطَيِّب ṭayyib\n\nحَسَن ḥasan means someone or something that is good-looking, handsome, or beautiful. Though it may also be inwardly good as well. So it can be used to describe someone who looks good and/or has good character.\nطَيِّب ṭayyib connotes inner purity and beauty. It can be used to describe a person with inner beauty and pure of heart. And it can also be used to describe, for example, pure and good foods, or other items.\nThere is quite an overlap in meaning and often either word may be used in a given context.\n\n\n« old » when used to describe a person\nThe word for « old » n Arabic is قَدِيم. So « an old book » is كِتَابٌ قَدِيمٌ.\nBut this word is not usually used to describe an old person. For example, in order to say « an old man », we will not say ✗ رَجُلٌ قَدِيمٌ. Instead, the adjective كَبِير is used. So we will say\n\nرَجُلٌ كَبِيرٌ\nrajulun kabīrun\n« an old man »\n\nContext will help determine whether كَبِير will mean « big » or « old » in a given situation.\n\n\n« easy » and « difficult »\nArabic has two word pairs for « easy » and « difficult »:\n\n\n\n« easy »\n« difficult »\n\n\n\n\nسَهْل\nصَعْب\n\n\nيَسِير\nعَسِير\n\n\n\nThey are often synonymous. But if occurring as a pair then سَهْل and صَعْب tend to occur together. Whereas يَسِير and عَسِير tend to occur together.",
+    "title": "11  The adjective",
+    "section": "11.4 Usage notes",
+    "text": "11.4 Usage notes\n\nحَسَن and طَيِّب\nArabic has two common adjectives for « good »:\n\nحَسَن ḥasan\nطَيِّب ṭayyib\n\nحَسَن ḥasan means someone or something that is good-looking, handsome, or beautiful. Though it may also be inwardly good as well. So it can be used to describe someone who looks good and/or has good character.\nطَيِّب ṭayyib connotes inner purity and beauty. It can be used to describe a person with inner beauty and pure of heart. And it can also be used to describe, for example, pure and good foods, or other items.\nThere is quite an overlap in meaning and often either word may be used in a given context.\n\n\n« old » when used to describe a person\nThe word for « old » n Arabic is قَدِيم. So « an old book » is كِتَابٌ قَدِيمٌ.\nBut this word is not usually used to describe an old person. For example, in order to say « an old man », we will not say ✗ رَجُلٌ قَدِيمٌ. Instead, the adjective كَبِير is used. So we will say\n\nرَجُلٌ كَبِيرٌ\nrajulun kabīrun\n« an old man »\n\nContext will help determine whether كَبِير will mean « big » or « old » in a given situation.\n\n\n« easy » and « difficult »\nArabic has two word pairs for « easy » and « difficult »:\n\n\n\n« easy »\n« difficult »\n\n\n\n\nسَهْل\nصَعْب\n\n\nيَسِير\nعَسِير\n\n\n\nThey are often synonymous. But if occurring as a pair then سَهْل and صَعْب tend to occur together. Whereas يَسِير and عَسِير tend to occur together.",
     "crumbs": [
-      "<span class='chapter-number'>12</span>  <span class='chapter-title'>The adjective</span>"
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The adjective</span>"
     ]
   },
   {
     "objectID": "content/diptote.html",
     "href": "content/diptote.html",
-    "title": "13  The semi-flexible noun",
+    "title": "12  The semi-flexible noun",
     "section": "",
-    "text": "13.1 Feminine markers\nBefore we discuss the semi-flexible noun, we will discuss feminine markers. We already know of one feminine marker: the ة. When a singular noun ends with ة, then that is an indication (with a few exceptions) that it is a feminine noun. Examples are:\nAs you can see, the feminine marker ة is never part of the noun’s root. It is thus considered extrinsic to the root.\nBy the way, ة is only a feminine marker for singular nouns. When we learn broken plurals in ?sec-broken-plurals, if Allah wills, we will see that ة is used frequently with masculine plurals.\nIn addition to ة, there are two more feminine markers: اء and ىٰ.\nHere are some examples of feminine nouns that end with these two feminine markers:\nThere is one important difference between ة, and the other two feminine markers: اء and ىٰ. ة is always extrinsic to the root But اء and ىٰ can sometimes be intrinisic to the root. In this case, they will not be feminine markers. Therefore the noun ending with an intrinsic اء and ىٰ will regularly be a masculine noun.\nHere are examples of masculine nouns which end with an intrinsic اء and ىٰ\nBy the way, just like ة, اء and ىٰ are only feminine markers for singular nouns. We will see in ?sec-broken-plurals if Allah wills, that masculine plural nouns can end with an extrinsic اء and ىٰ.\nAnother difference from ة is that ة is often added to the masculine noun to get a feminine noun. For example ة is added to صَغِير ṣag͡hīr « smallm » to get صَغِيرَة ṣag͡hīrah « smallf ».\nIn the case of اء and ىٰ, they are not added directly to a masculine noun to get the feminine noun. We will show examples of such noun pairs in the sections below.",
+    "text": "12.1 Feminine markers\nBefore we discuss the semi-flexible noun, we will discuss feminine markers. We already know of one feminine marker: the ة. When a singular noun ends with ة, then that is an indication (with a few exceptions) that it is a feminine noun. Examples are:\nAs you can see, the feminine marker ة is never part of the noun’s root. It is thus considered extrinsic to the root.\nBy the way, ة is only a feminine marker for singular nouns. When we learn broken plurals in ?sec-broken-plurals, if Allah wills, we will see that ة is used frequently with masculine plurals.\nIn addition to ة, there are two more feminine markers: اء and ىٰ.\nHere are some examples of feminine nouns that end with these two feminine markers:\nThere is one important difference between ة, and the other two feminine markers: اء and ىٰ. ة is always extrinsic to the root But اء and ىٰ can sometimes be intrinisic to the root. In this case, they will not be feminine markers. Therefore the noun ending with an intrinsic اء and ىٰ will regularly be a masculine noun.\nHere are examples of masculine nouns which end with an intrinsic اء and ىٰ\nBy the way, just like ة, اء and ىٰ are only feminine markers for singular nouns. We will see in ?sec-broken-plurals if Allah wills, that masculine plural nouns can end with an extrinsic اء and ىٰ.\nAnother difference from ة is that ة is often added to the masculine noun to get a feminine noun. For example ة is added to صَغِير ṣag͡hīr « smallm » to get صَغِيرَة ṣag͡hīrah « smallf ».\nIn the case of اء and ىٰ, they are not added directly to a masculine noun to get the feminine noun. We will show examples of such noun pairs in the sections below.",
     "crumbs": [
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>The semi-flexible noun</span>"
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>The semi-flexible noun</span>"
     ]
   },
   {
     "objectID": "content/diptote.html#feminine-markers",
     "href": "content/diptote.html#feminine-markers",
-    "title": "13  The semi-flexible noun",
+    "title": "12  The semi-flexible noun",
     "section": "",
     "text": "Root\nFeminine noun\n\n\n\n\n\n\nجري\nجَارِيَة\njāriyah\n« girl »\n\n\nصحب\nصَاحِبَة\nṣāḥibah\n« companionf »\n\n\nشجر\nشَجَرَة\ns͡hajarah\n« tree »\n\n\nصغر\nصَغِيرَة\nṣag͡hīrah\n« small »\n\n\n\n\n\n\n\n\n\n\nRoot\nFeminine noun\n\n\n\n\n\n\nصحر\nصَحْرَاء\nṣaḥrāʾ\n« desert »\n\n\nحمر\nحَمْرَاء\nḥamrāʾ\n« redf »\n\n\nبشر\nبُشْرَىٰ\nbus͡hrā\n« good news »\n\n\nغضب\nغَضْبَىٰ\ng͡had̤͡hbā\n« angryf »\n\n\n\n\n\n\n\n\nRoot\nMasculine noun\n\n\n\n\n\n\nهدي\nٱلْهُدَىٰ\nalhudā\n« the guidance »\n\n\nخبء\nخِبَاء\nk͡hibāʾ\n« a tent »",
     "crumbs": [
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>The semi-flexible noun</span>"
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>The semi-flexible noun</span>"
     ]
   },
   {
     "objectID": "content/diptote.html#fully-flexible-and-semi-flexible-nouns",
     "href": "content/diptote.html#fully-flexible-and-semi-flexible-nouns",
-    "title": "13  The semi-flexible noun",
-    "section": "13.2 Fully-flexible and semi-flexible nouns",
-    "text": "13.2 Fully-flexible and semi-flexible nouns\nIn all the nouns that we have studied so far, the case-marker changes for each case of the noun. So ◌ُ is the case-marker for the u-case, ◌َ is the case-marker for the a-case, and ◌ِ is the case-marker for the i-case. Here is the noun كِتَاب kitāb « book », as an indefinite and definite noun, in all three cases:\n\n\n\nCase\nIndefinite noun\nDefinite noun\n\n\n\n\nu-case\nكِتَابٌ\nاَلْكِتَابُ\n\n\na-case\nكِتَابًا\nاَلْكِتَابَ\n\n\ni-case\nكِتَابٍ\nاَلْكِتَابِ\n\n\n\nBecause the case-marker of كِتَاب changes for each case, we will call كِتَاب a fully-flexible noun noun.\nThere are some nouns for whom the case-marker only changes for some cases. We will call these nouns semi-flexible nouns. Here is an example of a semi-flexible noun, صَحْرَاء ṣaḥrāʾ « desert »:\n\n\n\nCase\nIndefinite\nDefinite\n\n\n\n\nu-case\nصَحْرَاءُ\nٱَلصَّحْرَاءُ\n\n\na-case\nصَحْرَاءَ\nٱَلصَّحْرَاءَ\n\n\ni-case\nصَحْرَاءَ\nٱَلصَّحْرَاءِ\n\n\n\nAs you can see, when صَحْرَاء ṣaḥrāʾ is indefinite, it is not tanwīned. Also, when it is indefinite and in the i-case, the vowel mark on its final letter is not ◌ِ but ◌َ. And so the noun looks identical in the a-case and i-case when it is indefinite.\nWhen it is definite, however, it behaves just like fully-flexible nouns.\nSo there are two differences between fully-flexible noun and semi-flexible nouns:\n\nWhen indefinite, a semi-flexible noun is not tanwīned.\nWhen indefinite and in the i-case, a semi-flexible noun’s final letter does not have an kasrah. Instead it shall have an fat·ḥah, just like when it is in the a-case.",
+    "title": "12  The semi-flexible noun",
+    "section": "12.2 Fully-flexible and semi-flexible nouns",
+    "text": "12.2 Fully-flexible and semi-flexible nouns\nIn all the nouns that we have studied so far, the case-marker changes for each case of the noun. So ◌ُ is the case-marker for the u-case, ◌َ is the case-marker for the a-case, and ◌ِ is the case-marker for the i-case. Here is the noun كِتَاب kitāb « book », as an indefinite and definite noun, in all three cases:\n\n\n\nCase\nIndefinite noun\nDefinite noun\n\n\n\n\nu-case\nكِتَابٌ\nاَلْكِتَابُ\n\n\na-case\nكِتَابًا\nاَلْكِتَابَ\n\n\ni-case\nكِتَابٍ\nاَلْكِتَابِ\n\n\n\nBecause the case-marker of كِتَاب changes for each case, we will call كِتَاب a fully-flexible noun noun.\nThere are some nouns for whom the case-marker only changes for some cases. We will call these nouns semi-flexible nouns. Here is an example of a semi-flexible noun, صَحْرَاء ṣaḥrāʾ « desert »:\n\n\n\nCase\nIndefinite\nDefinite\n\n\n\n\nu-case\nصَحْرَاءُ\nٱَلصَّحْرَاءُ\n\n\na-case\nصَحْرَاءَ\nٱَلصَّحْرَاءَ\n\n\ni-case\nصَحْرَاءَ\nٱَلصَّحْرَاءِ\n\n\n\nAs you can see, when صَحْرَاء ṣaḥrāʾ is indefinite, it is not tanwīned. Also, when it is indefinite and in the i-case, the vowel mark on its final letter is not ◌ِ but ◌َ. And so the noun looks identical in the a-case and i-case when it is indefinite.\nWhen it is definite, however, it behaves just like fully-flexible nouns.\nSo there are two differences between fully-flexible noun and semi-flexible nouns:\n\nWhen indefinite, a semi-flexible noun is not tanwīned.\nWhen indefinite and in the i-case, a semi-flexible noun’s final letter does not have an kasrah. Instead it shall have an fat·ḥah, just like when it is in the a-case.",
     "crumbs": [
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>The semi-flexible noun</span>"
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>The semi-flexible noun</span>"
     ]
   },
   {
     "objectID": "content/diptote.html#categories-of-semi-flexible-nouns",
     "href": "content/diptote.html#categories-of-semi-flexible-nouns",
-    "title": "13  The semi-flexible noun",
-    "section": "13.3 Categories of semi-flexible nouns",
-    "text": "13.3 Categories of semi-flexible nouns\nSemi-flexible nouns fall under different categories. We will discuss them below.\n\n13.3.1 Nouns that end with an extrinsic اء\nIf a noun ends with an اء, which is extrinsic to the word’s root, then it shall be a semi-flexible noun.\nWe have already seen an example of such a noun above: صَحْرَاء ṣaḥrāʾ « desert ». The root of this noun is صحر. You can see that the ending اء is not part of the root. Therefore it is a semi-flexible noun.\nHere is an example sentence with this noun:\n\nذَهَبَ ٱلرَّجُلُ فِي صَحْرَاءَ وَحْشَةٍ\nd͡hahaba ‑rrajulu fī ṣaḥrāʾa waḥs͡hatin\n« The man went in a desolate desert. »\n\nNote that because صَحْرَاءَ is semi-flexible noun, its case-marker is ◌َ, not ◌ِ, even though it is in the i-case. Furthermore it does not have tanwīn even though it is indefinite.\nNote also that because the adjective وَحْشَة is fully-flexible noun, its case-marker is ◌ِ. And it has tanwīn because it is indefinite. Note also that the adjective وَحْشَة is feminine to match the feminine gender of صَحْرَاءَ.\nAlso, beware, as we’ve already mentioned, that there are some words where the اء ending may be part of the word’s root, for example خِبَاء k͡hibāʾ « a tent » from the root خبء. These words will not be semi-flexible noun.\n\n\n13.3.2 Nouns that end with an extrinsic ىٰ\nIf a noun ends with an ىٰ which is extrinsic to the word’s root, then it shall be a semi-flexible noun. Furthermore, since these nouns already end with a ◌ٰ, their ending does not change with case and the word will appear the same in all cases.\nWe still call it a semi-flexible noun because we assume a virtual ◌ُ, ◌َ, etc. underneath, which the ىٰ prevents from being visible. Such presence of virtual elements in Arabic grammar is useful to formulate a unified grammar theory. We will see more examples of virtual elements in later chapters, if Allah wills.\nWe’ve already seen an example of such a word: بُشْرَىٰ bus͡hrā « good news ».\n\n\n\nCase\nIndefinite\nDefinite\n\n\n\n\nu-case\nبُشْرَىٰ\nٱَلبُشْرَىٰ\n\n\na-case\nبُشْرَىٰ\nٱَلبُشْرَىٰ\n\n\ni-case\nبُشْرَىٰ\nٱَلبُشْرَىٰ\n\n\n\nHere is an example of this word in a sentence:\n\nسَمِعَ الرَّجُلُ بُشْرَىٰ طَيِّبَةً\nsamiɛa ‑rrajulu bus͡hrā ṭayyibatan\n« The man heard good news. »\n\nNote that because بُشْرَىٰ is semi-flexible noun and already ending with ◌ٰ, it does not end with a ◌َ even though it is in the i-case. Furthermore it does not have tanwīn even though it is indefinite.\nNote also that because the adjective طَيِّبَة is fully-flexible noun, its case-marker is ◌ِ. And it has tanwīn because it is indefinite. Note also that the adjective طَيِّبَة is feminine to match the feminine gender of بُشْرَىٰ.\nBeware also that, just like in the case of اء, there are some words where ىٰ may be part of the word’s root, e.g. ٱَلْهُدَىٰ ʾalhudā « the guidance » whose root is هدي. These words will not be semi-flexible noun.\n\n\n13.3.3 Nouns on the pattern أَفْعَل\nIf a noun is on the pattern أَفْعَل ʾafɛal then it shall be a semi-flexible noun. There is no feminine marker on such words, so they will be masculine by default.\nMost colors and many physical characteristics fall into this pattern. Colors and physical characteristics are adjectival nouns. The masculine noun for such adjectival nouns is on the pattern أَفْعَل ʾafɛal. And the feminine adjectival noun is on the pattern فَعْلَاء faɛlāʾ (which is itself a semi-flexible noun pattern because of the extrinsic اء ending). Here are some examples of such adjectival nouns:\n\n\n\nRoot\nMasc. Noun\nFem. noun\nMeaning\n\n\n\n\nحمر\nأَحْمَر\nحَمْرَاء\nred\n\n\nسود\nأَسْوَد\nسَوْدَاء\nblack\n\n\nبيض\nأَبْيَض\nبَيْضَاء\nwhite\n\n\nعرج\nأَعْرَج\nعَرْجَاء\nlame\n\n\nحور\nأَحْوَر\nحَوْرَاء\nbeautiful eyed\n\n\nعمي\nأَعْمَىٰ\nعَمْيَاء\nblind\n\n\nبكم\nأَبْكَم\nبَكْمَاء\nmute\n\n\n\nNote that أَعْمَى ends with a ىٰ but this ىٰ is intrinsic to the root. So ىٰ here is not a feminine marker.\nHere is an example sentence:\n\nلَبِسَ ٱلرَّجُلُ قَمِيصًا أَبْيَضَ\nlabisa ‑rrajulu qamīṣan ʾabyad̤͡ha\n« The man wore a white shirt. »\n\n\n\n13.3.4 Adjectival nouns that end with an extrinsic ان\nThere are some adjectives which end with an extrinsic ان ending on the pattern فَعْلَان faɛlān. ان is not a feminine marker so the adjective will be masculine. But such adjectives will typically be semi-flexible noun. غَضْبَان g͡had̤͡hbān « angry » is such a semi-flexible noun adjective. Example:\n\nالرَّجُلُ غَضْبَانُ\narrajulu g͡had̤͡hbānu\n« The man is angry. »\n\nSee how in example (4), غَضْبَان does not have tanwīn because it is semi-flexible noun.\nThe feminine for such semi-flexible noun adjectives on the pattern فَعْلَان faɛlān. is not typically formed by adding a ة to the masculine noun. Instead, they are typically on the pattern فَعْلَىٰ faɛlā (They also happen to be semi-flexible nouns because of the ىٰ ending.) Here are some examples of these adjectives:\n\n\n\nRoot\nMasc. Noun\nFem. noun\nMeaning\n\n\n\n\nغضب\nغَضْبَان\nغَضْبَىٰ\nangry\n\n\nعطش\nعَطْشَان\nعَطْشَىٰ\nthirsty\n\n\nجوع\nجَوْعَان\nجَوْعَىٰ\nhungry",
+    "title": "12  The semi-flexible noun",
+    "section": "12.3 Categories of semi-flexible nouns",
+    "text": "12.3 Categories of semi-flexible nouns\nSemi-flexible nouns fall under different categories. We will discuss them below.\n\n12.3.1 Nouns that end with an extrinsic اء\nIf a noun ends with an اء, which is extrinsic to the word’s root, then it shall be a semi-flexible noun.\nWe have already seen an example of such a noun above: صَحْرَاء ṣaḥrāʾ « desert ». The root of this noun is صحر. You can see that the ending اء is not part of the root. Therefore it is a semi-flexible noun.\nHere is an example sentence with this noun:\n\nذَهَبَ ٱلرَّجُلُ فِي صَحْرَاءَ وَحْشَةٍ\nd͡hahaba ‑rrajulu fī ṣaḥrāʾa waḥs͡hatin\n« The man went in a desolate desert. »\n\nNote that because صَحْرَاءَ is semi-flexible noun, its case-marker is ◌َ, not ◌ِ, even though it is in the i-case. Furthermore it does not have tanwīn even though it is indefinite.\nNote also that because the adjective وَحْشَة is fully-flexible noun, its case-marker is ◌ِ. And it has tanwīn because it is indefinite. Note also that the adjective وَحْشَة is feminine to match the feminine gender of صَحْرَاءَ.\nAlso, beware, as we’ve already mentioned, that there are some words where the اء ending may be part of the word’s root, for example خِبَاء k͡hibāʾ « a tent » from the root خبء. These words will not be semi-flexible noun.\n\n\n12.3.2 Nouns that end with an extrinsic ىٰ\nIf a noun ends with an ىٰ which is extrinsic to the word’s root, then it shall be a semi-flexible noun. Furthermore, since these nouns already end with a ◌ٰ, their ending does not change with case and the word will appear the same in all cases.\nWe still call it a semi-flexible noun because we assume a virtual ◌ُ, ◌َ, etc. underneath, which the ىٰ prevents from being visible. Such presence of virtual elements in Arabic grammar is useful to formulate a unified grammar theory. We will see more examples of virtual elements in later chapters, if Allah wills.\nWe’ve already seen an example of such a word: بُشْرَىٰ bus͡hrā « good news ».\n\n\n\nCase\nIndefinite\nDefinite\n\n\n\n\nu-case\nبُشْرَىٰ\nٱَلبُشْرَىٰ\n\n\na-case\nبُشْرَىٰ\nٱَلبُشْرَىٰ\n\n\ni-case\nبُشْرَىٰ\nٱَلبُشْرَىٰ\n\n\n\nHere is an example of this word in a sentence:\n\nسَمِعَ الرَّجُلُ بُشْرَىٰ طَيِّبَةً\nsamiɛa ‑rrajulu bus͡hrā ṭayyibatan\n« The man heard good news. »\n\nNote that because بُشْرَىٰ is semi-flexible noun and already ending with ◌ٰ, it does not end with a ◌َ even though it is in the i-case. Furthermore it does not have tanwīn even though it is indefinite.\nNote also that because the adjective طَيِّبَة is fully-flexible noun, its case-marker is ◌ِ. And it has tanwīn because it is indefinite. Note also that the adjective طَيِّبَة is feminine to match the feminine gender of بُشْرَىٰ.\nBeware also that, just like in the case of اء, there are some words where ىٰ may be part of the word’s root, e.g. ٱَلْهُدَىٰ ʾalhudā « the guidance » whose root is هدي. These words will not be semi-flexible noun.\n\n\n12.3.3 Nouns on the pattern أَفْعَل\nIf a noun is on the pattern أَفْعَل ʾafɛal then it shall be a semi-flexible noun. There is no feminine marker on such words, so they will be masculine by default.\nMost colors and many physical characteristics fall into this pattern. Colors and physical characteristics are adjectival nouns. The masculine noun for such adjectival nouns is on the pattern أَفْعَل ʾafɛal. And the feminine adjectival noun is on the pattern فَعْلَاء faɛlāʾ (which is itself a semi-flexible noun pattern because of the extrinsic اء ending). Here are some examples of such adjectival nouns:\n\n\n\nRoot\nMasc. Noun\nFem. noun\nMeaning\n\n\n\n\nحمر\nأَحْمَر\nحَمْرَاء\nred\n\n\nسود\nأَسْوَد\nسَوْدَاء\nblack\n\n\nبيض\nأَبْيَض\nبَيْضَاء\nwhite\n\n\nعرج\nأَعْرَج\nعَرْجَاء\nlame\n\n\nحور\nأَحْوَر\nحَوْرَاء\nbeautiful eyed\n\n\nعمي\nأَعْمَىٰ\nعَمْيَاء\nblind\n\n\nبكم\nأَبْكَم\nبَكْمَاء\nmute\n\n\n\nNote that أَعْمَى ends with a ىٰ but this ىٰ is intrinsic to the root. So ىٰ here is not a feminine marker.\nHere is an example sentence:\n\nلَبِسَ ٱلرَّجُلُ قَمِيصًا أَبْيَضَ\nlabisa ‑rrajulu qamīṣan ʾabyad̤͡ha\n« The man wore a white shirt. »\n\n\n\n12.3.4 Adjectival nouns that end with an extrinsic ان\nThere are some adjectives which end with an extrinsic ان ending on the pattern فَعْلَان faɛlān. ان is not a feminine marker so the adjective will be masculine. But such adjectives will typically be semi-flexible noun. غَضْبَان g͡had̤͡hbān « angry » is such a semi-flexible noun adjective. Example:\n\nالرَّجُلُ غَضْبَانُ\narrajulu g͡had̤͡hbānu\n« The man is angry. »\n\nSee how in example (4), غَضْبَان does not have tanwīn because it is semi-flexible noun.\nThe feminine for such semi-flexible noun adjectives on the pattern فَعْلَان faɛlān. is not typically formed by adding a ة to the masculine noun. Instead, they are typically on the pattern فَعْلَىٰ faɛlā (They also happen to be semi-flexible nouns because of the ىٰ ending.) Here are some examples of these adjectives:\n\n\n\nRoot\nMasc. Noun\nFem. noun\nMeaning\n\n\n\n\nغضب\nغَضْبَان\nغَضْبَىٰ\nangry\n\n\nعطش\nعَطْشَان\nعَطْشَىٰ\nthirsty\n\n\nجوع\nجَوْعَان\nجَوْعَىٰ\nhungry",
     "crumbs": [
-      "<span class='chapter-number'>13</span>  <span class='chapter-title'>The semi-flexible noun</span>"
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>The semi-flexible noun</span>"
     ]
   },
   {
     "objectID": "content/proper_noun.html",
     "href": "content/proper_noun.html",
-    "title": "14  The proper noun",
+    "title": "13  The proper noun",
     "section": "",
-    "text": "14.1 Definiteness of proper nouns\nProper nouns are names for persons, and specific places and things.\nFor example, مُحَمَّد « Muḥammad » and زَيْد « Zayd » are male names. And زَيْنَب « Zaynab » and فَاطِمَة « Fāṭimah » are female names.\nIn many ways, proper nouns behave similarly to the common nouns that we have learned so far. So, for example, they have case and gender. But there is one notable difference: and that is that proper nouns are definite nouns even though they may not have ال.\nSo زَيْد and مُحَمَّد are definite nouns even though they do not have ال.\nIn fact, fully-flexible proper nouns can even take tanwīn, while remaining definite nouns. Here are some example sentences with proper nouns:",
+    "text": "13.1 Definiteness of proper nouns\nProper nouns are names for persons, and specific places and things.\nFor example, مُحَمَّد « Muḥammad » and زَيْد « Zayd » are male names. And زَيْنَب « Zaynab » and فَاطِمَة « Fāṭimah » are female names.\nIn many ways, proper nouns behave similarly to the common nouns that we have learned so far. So, for example, they have case and gender. But there is one notable difference: and that is that proper nouns are definite nouns even though they may not have ال.\nSo زَيْد and مُحَمَّد are definite nouns even though they do not have ال.\nIn fact, fully-flexible proper nouns can even take tanwīn, while remaining definite nouns. Here are some example sentences with proper nouns:",
     "crumbs": [
-      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The proper noun</span>"
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>The proper noun</span>"
     ]
   },
   {
     "objectID": "content/proper_noun.html#definiteness-of-proper-nouns",
     "href": "content/proper_noun.html#definiteness-of-proper-nouns",
-    "title": "14  The proper noun",
+    "title": "13  The proper noun",
     "section": "",
     "text": "زَيْدٌ وَلَدٌ طَيِّبٌ\nzaydun waladun ṭayyibun\n« Zayd is a good boy. »\nاَلْكِتَابُ مِنْ مُحَمَّدٍ\nalkitābu min muḥammadin\n« The book is from Muḥammad. »",
     "crumbs": [
-      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The proper noun</span>"
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>The proper noun</span>"
     ]
   },
   {
     "objectID": "content/proper_noun.html#semi-flexible-proper-nouns",
     "href": "content/proper_noun.html#semi-flexible-proper-nouns",
-    "title": "14  The proper noun",
-    "section": "14.2 Semi-flexible proper nouns",
-    "text": "14.2 Semi-flexible proper nouns\nSome proper nouns are semi-flexible. A proper noun will be semi-flexible if it falls under any of the following categories. Some names may fall into more than one category.\n\n14.2.1 Female names\nFemale names are typically semi-flexible. Here are some examples:\n\n\n\nفَاطِمَة\nFaṭimah\n\n\nجَمِيلَة\nJamīlah\n\n\nزَيْنَب\nZaynab\n\n\nمَرْيَم\nMaryam\n\n\n\nExample sentence:\n\nكَتَبَتْ زَيْنَبُ إِلىٰ مَرْيَمَ\nkatabat zaynabu ʾilā maryama\n« Zaynab wrote to Maryam. »\n\n\n\n14.2.2 Names that end with ة\nNames that end with ة are semi-flexible. These are usually female names, but some male names also have ة. Examples:\n\n\n\n\n\n\n\n\n\nMen’s names\n\nWomen’s names\n\n\n\n\n\nحَمْزَة\nḤamzah\nفَاطِمَة\nFaṭimah\n\n\nأُسَامَة\nUsāmah\nحَفْصَة\nḤafṣah\n\n\nطَلْحَة\nṬalḥah\nجَمِيلَة\nJamīlah\n\n\n\nExample sentence:\n\nكَتَبَ حَمْزَةُ إِلىٰ فَاطِمَةَ\nkataba ḥamzatu ʾilā fāṭimata\n« Ḥamzah wrote to Fāṭimah. »\n\n\n\n14.2.3 Names of non-Arabic origin\nNames that are not of Arabic origin will be semi-flexible. These include the names of most of the Prophets. Here are some examples:\n\n\n\nإِبْرَاهِيم\nIbrāhīm\n\n\nإِسْمَاعِيل\nIsmāɛīl\n\n\nإِسْحَاق\nIs·ḥāq\n\n\nيَعْقُوب\nYaɛqūb\n\n\nيُوسُف\nYūsuf\n\n\nمُوسَىٰ\nMūsā\n\n\nعِيسَىٰ\nƐīsā\n\n\n\n\n\n\n14.2.4 Other semi-flexible proper nouns\nThere are other, less common, categories of semi-flexible nouns. Here we will just give examples of such nouns:\n\n\n\nأَحْمَد\nAḥmad\n\n\nعُمَر\nƐumar\n\n\nعُثْمَان\nƐut͡hmān\n\n\nيَزِيد\nYazīd",
+    "title": "13  The proper noun",
+    "section": "13.2 Semi-flexible proper nouns",
+    "text": "13.2 Semi-flexible proper nouns\nSome proper nouns are semi-flexible. A proper noun will be semi-flexible if it falls under any of the following categories. Some names may fall into more than one category.\n\n13.2.1 Female names\nFemale names are typically semi-flexible. Here are some examples:\n\n\n\nفَاطِمَة\nFaṭimah\n\n\nجَمِيلَة\nJamīlah\n\n\nزَيْنَب\nZaynab\n\n\nمَرْيَم\nMaryam\n\n\n\nExample sentence:\n\nكَتَبَتْ زَيْنَبُ إِلىٰ مَرْيَمَ\nkatabat zaynabu ʾilā maryama\n« Zaynab wrote to Maryam. »\n\n\n\n13.2.2 Names that end with ة\nNames that end with ة are semi-flexible. These are usually female names, but some male names also have ة. Examples:\n\n\n\n\n\n\n\n\n\nMen’s names\n\nWomen’s names\n\n\n\n\n\nحَمْزَة\nḤamzah\nفَاطِمَة\nFaṭimah\n\n\nأُسَامَة\nUsāmah\nحَفْصَة\nḤafṣah\n\n\nطَلْحَة\nṬalḥah\nجَمِيلَة\nJamīlah\n\n\n\nExample sentence:\n\nكَتَبَ حَمْزَةُ إِلىٰ فَاطِمَةَ\nkataba ḥamzatu ʾilā fāṭimata\n« Ḥamzah wrote to Fāṭimah. »\n\n\n\n13.2.3 Names of non-Arabic origin\nNames that are not of Arabic origin will be semi-flexible. These include the names of most of the Prophets. Here are some examples:\n\n\n\nإِبْرَاهِيم\nIbrāhīm\n\n\nإِسْمَاعِيل\nIsmāɛīl\n\n\nإِسْحَاق\nIs·ḥāq\n\n\nيَعْقُوب\nYaɛqūb\n\n\nيُوسُف\nYūsuf\n\n\nمُوسَىٰ\nMūsā\n\n\nعِيسَىٰ\nƐīsā\n\n\n\n\n\n\n13.2.4 Other semi-flexible proper nouns\nThere are other, less common, categories of semi-flexible nouns. Here we will just give examples of such nouns:\n\n\n\nأَحْمَد\nAḥmad\n\n\nعُمَر\nƐumar\n\n\nعُثْمَان\nƐut͡hmān\n\n\nيَزِيد\nYazīd",
     "crumbs": [
-      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The proper noun</span>"
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>The proper noun</span>"
     ]
   },
   {
     "objectID": "content/proper_noun.html#fully-flexible-proper-nouns",
     "href": "content/proper_noun.html#fully-flexible-proper-nouns",
-    "title": "14  The proper noun",
-    "section": "14.3 Fully-flexible proper nouns",
-    "text": "14.3 Fully-flexible proper nouns\nProper nouns that don’t fall under the above categories will be fully-flexible. Examples:\n\n\n\nمُحَمَّد\nMuḥammad\n\n\nزَيْد\nZayd\n\n\nسَعِيد\nSaɛīd\n\n\nأُحُد\nUḥud (mountain)\n\n\n\nFor example:\n\nنَظَرَ مُحَمَّدٌ إِلىٰ زَيْدٍ عَلىٰ أُحُدٍ\nkataba muḥammadun ʾilā zaydin ɛalā ʾuḥudin\n« Muḥammad looked at Zayd on [Mount] Uḥud. »",
+    "title": "13  The proper noun",
+    "section": "13.3 Fully-flexible proper nouns",
+    "text": "13.3 Fully-flexible proper nouns\nProper nouns that don’t fall under the above categories will be fully-flexible. Examples:\n\n\n\nمُحَمَّد\nMuḥammad\n\n\nزَيْد\nZayd\n\n\nسَعِيد\nSaɛīd\n\n\nأُحُد\nUḥud (mountain)\n\n\n\nFor example:\n\nنَظَرَ مُحَمَّدٌ إِلىٰ زَيْدٍ عَلىٰ أُحُدٍ\nkataba muḥammadun ʾilā zaydin ɛalā ʾuḥudin\n« Muḥammad looked at Zayd on [Mount] Uḥud. »",
     "crumbs": [
-      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The proper noun</span>"
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>The proper noun</span>"
     ]
   },
   {
     "objectID": "content/proper_noun.html#proper-nouns-with-ال",
     "href": "content/proper_noun.html#proper-nouns-with-ال",
-    "title": "14  The proper noun",
-    "section": "14.4 Proper nouns with ال",
-    "text": "14.4 Proper nouns with ال\nMany proper nouns don’t have ال. However, some do. Here are some examples:\n\n\n\nالْحَسَن\nal‑Ḥasan (male name)\n\n\nالْعَبَّاس\nal‑Ɛabbās (male name)\n\n\nالنِّيل\nthe Nile (river)\n\n\nالْفَاتِحَة\n[Surah] al‑Fātiḥah\n\n\nالْجُمُعَة\nFriday\n\n\n\nExample sentence:\n\nكَتَبَ الْعَبَّاسُ إِلىٰ الْحَسَنِ\nkataba ‑lɛabbāsu ʾilā ‑lḥasani\n« al‑Ɛabbās wrote to al‑Ḥasan. »\n\nExample:\n\nالنِّيلُ نَهْرٌ طَوِيلٌ\nannīlu nahrun ṭawīlun\n« The Nile is a long river. »",
+    "title": "13  The proper noun",
+    "section": "13.4 Proper nouns with ال",
+    "text": "13.4 Proper nouns with ال\nMany proper nouns don’t have ال. However, some do. Here are some examples:\n\n\n\nالْحَسَن\nal‑Ḥasan (male name)\n\n\nالْعَبَّاس\nal‑Ɛabbās (male name)\n\n\nالنِّيل\nthe Nile (river)\n\n\nالْفَاتِحَة\n[Surah] al‑Fātiḥah\n\n\nالْجُمُعَة\nFriday\n\n\n\nExample sentence:\n\nكَتَبَ الْعَبَّاسُ إِلىٰ الْحَسَنِ\nkataba ‑lɛabbāsu ʾilā ‑lḥasani\n« al‑Ɛabbās wrote to al‑Ḥasan. »\n\nExample:\n\nالنِّيلُ نَهْرٌ طَوِيلٌ\nannīlu nahrun ṭawīlun\n« The Nile is a long river. »",
     "crumbs": [
-      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The proper noun</span>"
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>The proper noun</span>"
     ]
   },
   {
     "objectID": "content/proper_noun.html#proper-nouns-in-adjectival-phrases",
     "href": "content/proper_noun.html#proper-nouns-in-adjectival-phrases",
-    "title": "14  The proper noun",
-    "section": "14.5 Proper nouns in adjectival phrases",
-    "text": "14.5 Proper nouns in adjectival phrases\nWe know from Chapter 12 that a definite noun may be described by an adjective in an adjectival phrase. So for example, we can say:\n\nالْوَلَدُ الطَّيِّبُ\nalwaladu ‑ṭṭayibu\n« the good boy »\nالْبِنْتُ الجَمِيلَةُ\nalbintu ‑ljamīlatu\n« the beautiful girl »\n\nIn the same way, a proper noun may also be described by an adjective in an adjectival phrase. So we can say:\n\nزَيدٌ الطَّيِّبُ\nzayduni ‑ṭṭayibu\n« the good Zayd »\nزَيْنَبُ الجَمِيلَةُ\nzaynabu ‑ljamīlatu\n« the beautiful Zaynab »\n\nNote that the adjectives الطَّيِّبُ and الجَمِيلَةُ are still made definite with ال because they are describing the definite nouns زَيْد and زَيْنَب respectively.\nNote also that, as we learned in Chapter 6, a helper i vowel is added after the tanwīn of the proper noun زَيْدٌ in order to join over the connecting hamzah of ال in the next word.",
+    "title": "13  The proper noun",
+    "section": "13.5 Proper nouns in adjectival phrases",
+    "text": "13.5 Proper nouns in adjectival phrases\nWe know from Chapter 11 that a definite noun may be described by an adjective in an adjectival phrase. So for example, we can say:\n\nالْوَلَدُ الطَّيِّبُ\nalwaladu ‑ṭṭayibu\n« the good boy »\nالْبِنْتُ الجَمِيلَةُ\nalbintu ‑ljamīlatu\n« the beautiful girl »\n\nIn the same way, a proper noun may also be described by an adjective in an adjectival phrase. So we can say:\n\nزَيدٌ الطَّيِّبُ\nzayduni ‑ṭṭayibu\n« the good Zayd »\nزَيْنَبُ الجَمِيلَةُ\nzaynabu ‑ljamīlatu\n« the beautiful Zaynab »\n\nNote that the adjectives الطَّيِّبُ and الجَمِيلَةُ are still made definite with ال because they are describing the definite nouns زَيْد and زَيْنَب respectively.\nNote also that, as we learned in ?sec-wasla, a helper i vowel is added after the tanwīn of the proper noun زَيْدٌ in order to join over the connecting hamzah of ال in the next word.",
     "crumbs": [
-      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The proper noun</span>"
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>The proper noun</span>"
     ]
   },
   {
     "objectID": "content/proper_noun.html#adjectives-used-as-names",
     "href": "content/proper_noun.html#adjectives-used-as-names",
-    "title": "14  The proper noun",
-    "section": "14.6 Adjectives used as names",
-    "text": "14.6 Adjectives used as names\nAdjectives that have good meanings, are often given as names. So for example, حَسَن ḥasan is a definite adjective that means « good ». It is used as the male name « al‑Ḥasan ».\nAnd جَمِيل jamīl is an adjective that means « beautiful ». Its feminine version جَمِيلَة is used as the female name « Jamīlah ».\nNote that when جَمِيلَة is used as an adjective then it will be fully-flexible. But when it is a female name then it will be semi-flexible. Example:\n\nسَكَنَتْ جَمِيلَــةُ فِي بَيْتٍ جَمِيلَــةٍ\nsakanat jamīlatu fī baytin jamīlatin\n« Jamīlah lived in a beautiful house. »",
+    "title": "13  The proper noun",
+    "section": "13.6 Adjectives used as names",
+    "text": "13.6 Adjectives used as names\nAdjectives that have good meanings, are often given as names. So for example, حَسَن ḥasan is a definite adjective that means « good ». It is used as the male name « al‑Ḥasan ».\nAnd جَمِيل jamīl is an adjective that means « beautiful ». Its feminine version جَمِيلَة is used as the female name « Jamīlah ».\nNote that when جَمِيلَة is used as an adjective then it will be fully-flexible. But when it is a female name then it will be semi-flexible. Example:\n\nسَكَنَتْ جَمِيلَــةُ فِي بَيْتٍ جَمِيلَــةٍ\nsakanat jamīlatu fī baytin jamīlatin\n« Jamīlah lived in a beautiful house. »",
     "crumbs": [
-      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The proper noun</span>"
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>The proper noun</span>"
     ]
   },
   {
     "objectID": "content/proper_noun.html#place-names",
     "href": "content/proper_noun.html#place-names",
-    "title": "14  The proper noun",
-    "section": "14.7 Place names",
-    "text": "14.7 Place names\nMost place names are feminine. And some are masculine. This is on a case-by-case basis. Feminine place names will be semi-flexible due to their femininity. Here are some examples of place names:\n\n\n\nمِصْر\nfem.\nEgypt\n\n\nمَكَّة\nfem.\nMakkah\n\n\nالْمَدِينَة\nfem.\nMadinah\n\n\nالشَّام\nfem.\nSyria\n\n\nالْعِرَاق\nmasc.\nIraq\n\n\nالْيَمَن\nmasc.\nYemen\n\n\n\nExample sentence:\n\nذَهَبَ زَيْدٌ مِنْ مَكَّةَ الْمُكَرَّمَةِ إِلَى الْمَدِينَةِ الْمُنَوَّرَةِ\nd͡hahaba zaydun min makkata ‑lmukarramati ʾilā ‑lmadīnati ‑lmunawwarati\n« Zayd went from the honored Makkah to the illuminated Madinah »",
+    "title": "13  The proper noun",
+    "section": "13.7 Place names",
+    "text": "13.7 Place names\nMost place names are feminine. And some are masculine. This is on a case-by-case basis. Feminine place names will be semi-flexible due to their femininity. Here are some examples of place names:\n\n\n\nمِصْر\nfem.\nEgypt\n\n\nمَكَّة\nfem.\nMakkah\n\n\nالْمَدِينَة\nfem.\nMadinah\n\n\nالشَّام\nfem.\nSyria\n\n\nالْعِرَاق\nmasc.\nIraq\n\n\nالْيَمَن\nmasc.\nYemen\n\n\n\nExample sentence:\n\nذَهَبَ زَيْدٌ مِنْ مَكَّةَ الْمُكَرَّمَةِ إِلَى الْمَدِينَةِ الْمُنَوَّرَةِ\nd͡hahaba zaydun min makkata ‑lmukarramati ʾilā ‑lmadīnati ‑lmunawwarati\n« Zayd went from the honored Makkah to the illuminated Madinah »",
     "crumbs": [
-      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The proper noun</span>"
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>The proper noun</span>"
     ]
   },
   {
     "objectID": "content/proper_noun.html#usage-notes",
     "href": "content/proper_noun.html#usage-notes",
-    "title": "14  The proper noun",
-    "section": "14.8 Usage notes",
-    "text": "14.8 Usage notes\n\nالْمَدِينَة\nالْمَدِينَة almadīnah literally means « the city » and it can be used as a definite common noun for any city. But it is also specifically used as a proper noun that is the name of the Prophet ﷺ’s City Madinah.\nContext will be needed to determine which meaning is intended in a given situation.",
+    "title": "13  The proper noun",
+    "section": "13.8 Usage notes",
+    "text": "13.8 Usage notes\n\nالْمَدِينَة\nالْمَدِينَة almadīnah literally means « the city » and it can be used as a definite common noun for any city. But it is also specifically used as a proper noun that is the name of the Prophet ﷺ’s City Madinah.\nContext will be needed to determine which meaning is intended in a given situation.",
     "crumbs": [
-      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The proper noun</span>"
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>The proper noun</span>"
     ]
   },
   {
     "objectID": "content/idafa1.html",
     "href": "content/idafa1.html",
-    "title": "15  Possession",
+    "title": "14  Possession",
     "section": "",
-    "text": "15.1 Case of the possessee and possessor\nPossession is expressed in English using « ’s » or « of ». For example:\nIn the examples above, the « boy » is the possessor and the « book » is the possessee.\nThe following is an example of a possession in Arabic:\nFigure 15.1 depicts the parts of the possession.\nThe possession construction in Arabic has the following properties:\nWe will discuss these properties below:\nThe possessor in a possession is always in the i-case. The possessee may be in any case, depending on its function in the sentence. For example,\nThe possessee is in the u-case:\nThe possessee is in the a-case:\nThe possessee is in the i-case:",
+    "text": "14.1 Case of the possessee and possessor\nPossession is expressed in English using « ’s » or « of ». For example:\nIn the examples above, the « boy » is the possessor and the « book » is the possessee.\nThe following is an example of a possession in Arabic:\nFigure 14.1 depicts the parts of the possession.\nThe possession construction in Arabic has the following properties:\nWe will discuss these properties below:\nThe possessor in a possession is always in the i-case. The possessee may be in any case, depending on its function in the sentence. For example,\nThe possessee is in the u-case:\nThe possessee is in the a-case:\nThe possessee is in the i-case:",
     "crumbs": [
-      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Possession</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Possession</span>"
     ]
   },
   {
     "objectID": "content/idafa1.html#case-of-the-possessee-and-possessor",
     "href": "content/idafa1.html#case-of-the-possessee-and-possessor",
-    "title": "15  Possession",
+    "title": "14  Possession",
     "section": "",
     "text": "كِتَابُ الْغُلَامِ ثَقِيلٌ\nkitābu ‑lg͡hulāmi t͡haqīlun\n« The boy’s book is heavy. »\n\n\n\nقَرَأَتِ الرَّجُلُ كِتَابَ الْغُلَامِ\nqaraʾa ‑rrajulu kitāba ‑lg͡hulāmi\n« The girl read the boy’s book. »\n\n\n\nكَتَبَ الرَّجُلُ فِي كِتَابِ الْغُلَامِ.\nkataba ‑rrajulu fī kitābi ‑lg͡hulāmi\n« The man wrote in the boy’s book. »",
     "crumbs": [
-      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Possession</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Possession</span>"
     ]
   },
   {
     "objectID": "content/idafa1.html#definiteness-of-the-possession",
     "href": "content/idafa1.html#definiteness-of-the-possession",
-    "title": "15  Possession",
-    "section": "15.2 Definiteness of the possession",
-    "text": "15.2 Definiteness of the possession\nConsider again the possession expression we have been using so far:\n\nكِتَابُ الْغُلَامِ\nkitābu ‑lg͡hulāmi\n« the boy’s book »\n\nThe possessor الْغُلَام is definite because it is prefixed by ال « the ». Therefore we have translated it as « the boy ». The possessee كِتَاب is not made definite by ال. Nor is it made indefinite by tanwīn.  Rather, its definiteness is determined by the possessor. Because the possessor الْغُلَام is definite, therefore the possessee كِتَاب is also definite. The entire possession is definite. \nConsider now the case when the possessor is indefinite.\n\nكِتَابُ غُلَامٍ\nkitābu g͡hulāmin\n« a boy’s book »\n\nIn example (8) above, the possessor غُلَامٍ is indefinite because it is tanwīned and because it is not prefixed by ال. Therefore we have translated it as « a boy ».\nThe possessee كِتَاب is neither tanwīned, nor does it have ال. Its definiteness is, again, determined by the possessor. Because the possessor غُلَامٍ is indefinite, therefore the possessee كِتَاب is also indefinite. The entire possession is indefinite.\nHere are some examples of definite and indefinite possessions.\n\nلَبِسَ الطِّفْلُ قَمِيصَ رَجُلٍ\n« The child wore a man’s shirt. »\nرَفَعَ أَمِيرُ الْجَيْشِ رَايَةَ الْمَلِكِ\n« The army’s commander raised the king’s flag. »\nجَلَسَ الرَّجُلُ فِي ظِلِّ شَجَرَةٍ\n« The man sat in a tree’s shade. »",
+    "title": "14  Possession",
+    "section": "14.2 Definiteness of the possession",
+    "text": "14.2 Definiteness of the possession\nConsider again the possession expression we have been using so far:\n\nكِتَابُ الْغُلَامِ\nkitābu ‑lg͡hulāmi\n« the boy’s book »\n\nThe possessor الْغُلَام is definite because it is prefixed by ال « the ». Therefore we have translated it as « the boy ». The possessee كِتَاب is not made definite by ال. Nor is it made indefinite by tanwīn.  Rather, its definiteness is determined by the possessor. Because the possessor الْغُلَام is definite, therefore the possessee كِتَاب is also definite. The entire possession is definite. \nConsider now the case when the possessor is indefinite.\n\nكِتَابُ غُلَامٍ\nkitābu g͡hulāmin\n« a boy’s book »\n\nIn example (8) above, the possessor غُلَامٍ is indefinite because it is tanwīned and because it is not prefixed by ال. Therefore we have translated it as « a boy ».\nThe possessee كِتَاب is neither tanwīned, nor does it have ال. Its definiteness is, again, determined by the possessor. Because the possessor غُلَامٍ is indefinite, therefore the possessee كِتَاب is also indefinite. The entire possession is indefinite.\nHere are some examples of definite and indefinite possessions.\n\nلَبِسَ الطِّفْلُ قَمِيصَ رَجُلٍ\n« The child wore a man’s shirt. »\nرَفَعَ أَمِيرُ الْجَيْشِ رَايَةَ الْمَلِكِ\n« The army’s commander raised the king’s flag. »\nجَلَسَ الرَّجُلُ فِي ظِلِّ شَجَرَةٍ\n« The man sat in a tree’s shade. »",
     "crumbs": [
-      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Possession</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Possession</span>"
     ]
   },
   {
     "objectID": "content/idafa1.html#translating-the-possession-using-of",
     "href": "content/idafa1.html#translating-the-possession-using-of",
-    "title": "15  Possession",
-    "section": "15.3 Translating the possession using « of »",
-    "text": "15.3 Translating the possession using « of »\nSo far we have been using the English « ’s » to translate the Arabic possession. Examples:\n\nبَيْتُ رَجُلٍ\n« a man’s house »\nبَيْتُ الرَّجُلِ\n« the man’s house »\n\nInstead of using « ’s » we may use « of » as well. For example:\n\nبَيْتُ رَجُلٍ\n« a/the house of a man »\nبَيْتُ الرَّجُلِ\n« a/the house of the man »\n\nNote that the possessee « house » may be prefixed with either « a » or « the ». This will depend on what is more natural in English. Often times both will fit. Here are some examples:\n\nلَبِسَ الطِّفْلُ قَمِيصَ رَجُلٍ\n« The child wore a/the shirt of a man. »\nرَفَعَ أَمِيرُ الْجَيْشِ رَايَةَ الْمَلِكِ\n« The commander of the army raised the flag of the king. »\nجَلَسَ ٱلرَّجُلُ فِي ظِلِّ شَجَرَةٍ\n« The man sat in the shade of a tree. »\nفَتَحَ ٱللِّصُّ شُبَّاكَ الْبَيْتِ وَدَخَلَ الْبَيْتَ\n« The thief opened a/the window of the house and entered the house. »\n\nIt is important to understand that translating the possessee into English with « a » or « the » is purely for the reason of obtaining a natural translation. It does not affect whether or not the possessee is grammatically considered definite in Arabic.\nAs we mentioned earlier, the definiteness of the possessee in Arabic depends only on the definiteness of the possessor. If the possessor is definite then the possessee shall be considered definite as well. And if the possessor is indefinite then the possessee shall be considered indefinite as well.\nIf the possessor is definite, and it is desired to make the possessee grammatically indefinite (perhaps to indicate that there is more than one of them), then it is necassary to break the possession, and use a prepositional phrase instead. Usually the preposition لِ is used, which, here, will mean « of ». Example:\n\nذَهَبَ الْغُلَامُ إِلَىٰ بَيْتٍ لِــلرَّجُلِ\n« The boy went to a house of the man. »\nفَتَحَ اللِّصُّ شُبَّاكًا مِنَ الْبَيْتِ وَدَخَلَ الْبَيْتَ\n« The thief opened a window of the house and entered the house. »",
+    "title": "14  Possession",
+    "section": "14.3 Translating the possession using « of »",
+    "text": "14.3 Translating the possession using « of »\nSo far we have been using the English « ’s » to translate the Arabic possession. Examples:\n\nبَيْتُ رَجُلٍ\n« a man’s house »\nبَيْتُ الرَّجُلِ\n« the man’s house »\n\nInstead of using « ’s » we may use « of » as well. For example:\n\nبَيْتُ رَجُلٍ\n« a/the house of a man »\nبَيْتُ الرَّجُلِ\n« a/the house of the man »\n\nNote that the possessee « house » may be prefixed with either « a » or « the ». This will depend on what is more natural in English. Often times both will fit. Here are some examples:\n\nلَبِسَ الطِّفْلُ قَمِيصَ رَجُلٍ\n« The child wore a/the shirt of a man. »\nرَفَعَ أَمِيرُ الْجَيْشِ رَايَةَ الْمَلِكِ\n« The commander of the army raised the flag of the king. »\nجَلَسَ ٱلرَّجُلُ فِي ظِلِّ شَجَرَةٍ\n« The man sat in the shade of a tree. »\nفَتَحَ ٱللِّصُّ شُبَّاكَ الْبَيْتِ وَدَخَلَ الْبَيْتَ\n« The thief opened a/the window of the house and entered the house. »\n\nIt is important to understand that translating the possessee into English with « a » or « the » is purely for the reason of obtaining a natural translation. It does not affect whether or not the possessee is grammatically considered definite in Arabic.\nAs we mentioned earlier, the definiteness of the possessee in Arabic depends only on the definiteness of the possessor. If the possessor is definite then the possessee shall be considered definite as well. And if the possessor is indefinite then the possessee shall be considered indefinite as well.\nIf the possessor is definite, and it is desired to make the possessee grammatically indefinite (perhaps to indicate that there is more than one of them), then it is necassary to break the possession, and use a prepositional phrase instead. Usually the preposition لِ is used, which, here, will mean « of ». Example:\n\nذَهَبَ الْغُلَامُ إِلَىٰ بَيْتٍ لِــلرَّجُلِ\n« The boy went to a house of the man. »\nفَتَحَ اللِّصُّ شُبَّاكًا مِنَ الْبَيْتِ وَدَخَلَ الْبَيْتَ\n« The thief opened a window of the house and entered the house. »",
     "crumbs": [
-      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Possession</span>"
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Possession</span>"
     ]
   },
   {
     "objectID": "content/detached_pronouns.html",
     "href": "content/detached_pronouns.html",
-    "title": "16  The detached pronouns",
+    "title": "15  The detached pronouns",
     "section": "",
-    "text": "16.1 The detached pronouns\nPronouns are a special kind of nouns that refer to a person or things that is already known. Here are some examples of pronouns in English:\nIn Arabic, pronouns are of three kinds:\nIn this chapter we will study the detached and attached pronouns for singular nouns.\nDetached pronouns are called as such because they are not attached in writing to the previous word. The following are the singular detached pronouns in Arabic:\nNote: « m.sg. » stands for « masculine singular ». And « f.sg. » stands for « feminine singular ».\nNote that Arabic uses separate masculine and feminine pronouns for « you ». But it uses the same pronoun أَنَا for both genders of « I ».\nAlso note that the final alif in أَنَا « I » is silent. That is, it ends with a short vowel ana, not a long vowel ✗ anā.\nFor now, we will say that we will use the detached pronouns to replace nouns in the u-case. For example, as te subject of a sentence. Here are some examples of the detached pronouns in sentences:",
+    "text": "15.1 The detached pronouns\nPronouns are a special kind of nouns that refer to a person or things that is already known. Here are some examples of pronouns in English:\nIn Arabic, pronouns are of three kinds:\nIn this chapter we will study the detached and attached pronouns for singular nouns.\nDetached pronouns are called as such because they are not attached in writing to the previous word. The following are the singular detached pronouns in Arabic:\nNote: « m.sg. » stands for « masculine singular ». And « f.sg. » stands for « feminine singular ».\nNote that Arabic uses separate masculine and feminine pronouns for « you ». But it uses the same pronoun أَنَا for both genders of « I ».\nAlso note that the final alif in أَنَا « I » is silent. That is, it ends with a short vowel ana, not a long vowel ✗ anā.\nFor now, we will say that we will use the detached pronouns to replace nouns in the u-case. For example, as te subject of a sentence. Here are some examples of the detached pronouns in sentences:",
     "crumbs": [
-      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The detached pronouns</span>"
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>The detached pronouns</span>"
     ]
   },
   {
     "objectID": "content/detached_pronouns.html#the-detached-pronouns",
     "href": "content/detached_pronouns.html#the-detached-pronouns",
-    "title": "16  The detached pronouns",
+    "title": "15  The detached pronouns",
     "section": "",
     "text": "هُوَ\nhuwa\nhe\n\n\nهِيَ\nhiya\nshe\n\n\nأَنْتَ\nanta\nyoum.sg.\n\n\nأَنْتِ\nanti\nyouf.sg.\n\n\nأَنَا\nana\nI\n\n\n\n\n\n\n\n\nهُوَ رَجُلٌ\nhuwa rajulun\n« He is a man. »\nهِيَ مَرْيَمُ\nhiya maryamu\n« She is Maryam »\nأَنْتَ كَرِيمٌ\nanta karīmun\n« You are honorable. »\nأَنْتِ جَارِيَةٌ طَيِّبَةٌ\nanti jāriyatun ṭayyibatun\n« You are a good girl. »\nأَنَا طَوِيلٌ\nana ṭawīlun\n« I am tall. »\n(This is if spoken by a male person. If a female says this, then she wil say, أَنَا طَوِيلَــةٌ)",
     "crumbs": [
-      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The detached pronouns</span>"
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>The detached pronouns</span>"
     ]
   },
   {
     "objectID": "content/detached_pronouns.html#sec-properties-pronouns",
     "href": "content/detached_pronouns.html#sec-properties-pronouns",
-    "title": "16  The detached pronouns",
-    "section": "16.2 Properties of pronouns",
-    "text": "16.2 Properties of pronouns\nrigid\ndefinite\ncannot be described in an adjectival phrase\nThese properties also to the attached pronouns (Chapter 17) and doer pronouns (Chapter 18).",
+    "title": "15  The detached pronouns",
+    "section": "15.2 Properties of pronouns",
+    "text": "15.2 Properties of pronouns\nrigid\ndefinite\ncannot be described in an adjectival phrase\nThese properties also to the attached pronouns (Chapter 16) and doer pronouns (Chapter 17).",
     "crumbs": [
-      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The detached pronouns</span>"
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>The detached pronouns</span>"
     ]
   },
   {
     "objectID": "content/attached_pronouns.html",
     "href": "content/attached_pronouns.html",
-    "title": "17  The attached pronouns",
+    "title": "16  The attached pronouns",
     "section": "",
-    "text": "17.1 The attached pronoun must be attached to a specific previous word\nHere are the attached pronouns:\nNote that again there are separate masculine and feminine pronouns except for the speaker « me ».\nAttached pronouns are used in the following cases:\nHere is an example:\nWhen the attached pronoun is a possessor, then it will be translated as « his, her, your, my », etc. For examples:\nHere are some rules for the attached pronouns:\nAs the name suggests, the attached pronoun must be attached to the word before it in sentence word order. But this word cannot be arbitrary. When the pronoun is in the i-case due to a preposition (or pseudo-preposition), then the pronoun is attached to the preposition, as in example (1) above.\nAnd when the pronoun is in the i-case as the possessor in a possession, then it must be attached to the possessee. For example:\nAnd when the pronoun is the direct object of a verb it is attached to the verb. The doer noun will occur after the attached pronoun. For example:\nIn example (4), the attached pronoun كَ is attached to the verb سَأَلَ. The doer noun زَيْد occurs after the pronoun.\nIf the letter before the attached pronoun does not join in writing (ا، د، ذ، ر، ز، و), then the pronoun is still attached to the word. It is just not joined to it. For example:",
+    "text": "16.1 The attached pronoun must be attached to a specific previous word\nHere are the attached pronouns:\nNote that again there are separate masculine and feminine pronouns except for the speaker « me ».\nAttached pronouns are used in the following cases:\nHere is an example:\nWhen the attached pronoun is a possessor, then it will be translated as « his, her, your, my », etc. For examples:\nHere are some rules for the attached pronouns:\nAs the name suggests, the attached pronoun must be attached to the word before it in sentence word order. But this word cannot be arbitrary. When the pronoun is in the i-case due to a preposition (or pseudo-preposition), then the pronoun is attached to the preposition, as in example (1) above.\nAnd when the pronoun is in the i-case as the possessor in a possession, then it must be attached to the possessee. For example:\nAnd when the pronoun is the direct object of a verb it is attached to the verb. The doer noun will occur after the attached pronoun. For example:\nIn example (4), the attached pronoun كَ is attached to the verb سَأَلَ. The doer noun زَيْد occurs after the pronoun.\nIf the letter before the attached pronoun does not join in writing (ا، د، ذ، ر، ز، و), then the pronoun is still attached to the word. It is just not joined to it. For example:",
     "crumbs": [
-      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The attached pronouns</span>"
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The attached pronouns</span>"
     ]
   },
   {
     "objectID": "content/attached_pronouns.html#the-attached-pronoun-must-be-attached-to-a-specific-previous-word",
     "href": "content/attached_pronouns.html#the-attached-pronoun-must-be-attached-to-a-specific-previous-word",
-    "title": "17  The attached pronouns",
+    "title": "16  The attached pronouns",
     "section": "",
     "text": "كِتَابُكَ\nkitābuka\n« your book »\n\n\n\nسَأَلَــكَ زَيْدٌ\nsaʾalaka zaydun\n« Zayd asked youm.sg.. »\n\n\n\n\nوَجَدَكِ يُوسُفُ\nwajadaki yūsufu\n« Yūsuf found youf.sg.. »",
     "crumbs": [
-      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The attached pronouns</span>"
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The attached pronouns</span>"
     ]
   },
   {
     "objectID": "content/attached_pronouns.html#attached-pronouns-with-إلى-and-على",
     "href": "content/attached_pronouns.html#attached-pronouns-with-إلى-and-على",
-    "title": "17  The attached pronouns",
-    "section": "17.2 Attached pronouns with إِلَىٰ and عَلَىٰ",
-    "text": "17.2 Attached pronouns with إِلَىٰ and عَلَىٰ\nWhen an attached pronoun is attached to إِلَىٰ or عَلَىٰ, then the ىٰ is converted to a يْ. For example:\n\nإِلَيْهَا\nilayhā\n« to her »\nعَلَيْكَ\nɛalayka\n« on you »",
+    "title": "16  The attached pronouns",
+    "section": "16.2 Attached pronouns with إِلَىٰ and عَلَىٰ",
+    "text": "16.2 Attached pronouns with إِلَىٰ and عَلَىٰ\nWhen an attached pronoun is attached to إِلَىٰ or عَلَىٰ, then the ىٰ is converted to a يْ. For example:\n\nإِلَيْهَا\nilayhā\n« to her »\nعَلَيْكَ\nɛalayka\n« on you »",
     "crumbs": [
-      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The attached pronouns</span>"
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The attached pronouns</span>"
     ]
   },
   {
     "objectID": "content/attached_pronouns.html#attached-pronouns-after-ى",
     "href": "content/attached_pronouns.html#attached-pronouns-after-ى",
-    "title": "17  The attached pronouns",
-    "section": "17.3 Attached pronouns after ىٰ",
-    "text": "17.3 Attached pronouns after ىٰ\nBesides إِلَىٰ or عَلَىٰ, which are covered above, when an attached pronoun is attached to a word that ends with ىٰ, then the ىٰ is converted to an alif in writing before adding the attached pronoun. For example:\n\nبُشْرَاكَ\nbus͡hrāka\n« your good news »",
+    "title": "16  The attached pronouns",
+    "section": "16.3 Attached pronouns after ىٰ",
+    "text": "16.3 Attached pronouns after ىٰ\nBesides إِلَىٰ or عَلَىٰ, which are covered above, when an attached pronoun is attached to a word that ends with ىٰ, then the ىٰ is converted to an alif in writing before adding the attached pronoun. For example:\n\nبُشْرَاكَ\nbus͡hrāka\n« your good news »",
     "crumbs": [
-      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The attached pronouns</span>"
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The attached pronouns</span>"
     ]
   },
   {
     "objectID": "content/attached_pronouns.html#rules-for-the-singular-masculine-attached-pronoun-ه",
     "href": "content/attached_pronouns.html#rules-for-the-singular-masculine-attached-pronoun-ه",
-    "title": "17  The attached pronouns",
-    "section": "17.4 Rules for the singular masculine attached pronoun ه",
-    "text": "17.4 Rules for the singular masculine attached pronoun ه\n\nهُ hu becomes هِ hi\nWhen the sound before the the singular masculine attached pronoun ه is i, ī, or ay, then the pronoun becomes هِ hi instead of هُ hu. For example:\n\nإِلَيْهِ\nilayhi\n« to him »\nفِيهِ\nfīhi\nin him\nبِهِ\nbihī\n« with him »\n\n\n\nIts vowel may be elongated\nWhen the sound before the the singular masculine attached pronoun ه is a short vowel (u, a, i), then the vowel on ه is elongated in pronunciation (but not in writing) to hū/hī. Examples:\n\nكِتَابُهُ\nkitābuhū\n« his book »\nبِهِ\nbihī\n« with him »\nوَجَدَهُ زَيْدٌ\nwajadahū zaydun\n« Zayd found him. »\n\nOtherwise the vowel on ه remains short.\n\nفِيهِ\nfīhi\nin him\nإِلَيْهِ\nilayhi\n« to him »\nمِنْهُ\nminhu\n« from him »",
+    "title": "16  The attached pronouns",
+    "section": "16.4 Rules for the singular masculine attached pronoun ه",
+    "text": "16.4 Rules for the singular masculine attached pronoun ه\n\nهُ hu becomes هِ hi\nWhen the sound before the the singular masculine attached pronoun ه is i, ī, or ay, then the pronoun becomes هِ hi instead of هُ hu. For example:\n\nإِلَيْهِ\nilayhi\n« to him »\nفِيهِ\nfīhi\nin him\nبِهِ\nbihī\n« with him »\n\n\n\nIts vowel may be elongated\nWhen the sound before the the singular masculine attached pronoun ه is a short vowel (u, a, i), then the vowel on ه is elongated in pronunciation (but not in writing) to hū/hī. Examples:\n\nكِتَابُهُ\nkitābuhū\n« his book »\nبِهِ\nbihī\n« with him »\nوَجَدَهُ زَيْدٌ\nwajadahū zaydun\n« Zayd found him. »\n\nOtherwise the vowel on ه remains short.\n\nفِيهِ\nfīhi\nin him\nإِلَيْهِ\nilayhi\n« to him »\nمِنْهُ\nminhu\n« from him »",
     "crumbs": [
-      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The attached pronouns</span>"
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The attached pronouns</span>"
     ]
   },
   {
     "objectID": "content/attached_pronouns.html#rules-for-ي-me",
     "href": "content/attached_pronouns.html#rules-for-ي-me",
-    "title": "17  The attached pronouns",
-    "section": "17.5 Rules for ي « me »",
-    "text": "17.5 Rules for ي « me »\n\nThe previous vowel is forced to have a ◌ِ\nWhen the vowel before ي is a short vowel, then it is forced to take a ◌ِ. For example:\n\n\nقَرَأَ زَيْدٌ كِتَابِــي\nqaraʾa zaydun kitābī\n« Zayd read my book. »\n\nIn example (18) above, the direct object كِتَاب « book » was to have a ◌َ for its case-marker because of its a-case. But the attached pronoun ي forced it to have a ◌ِ at its end.\n\n\nي may be ī or ya\nOptionally, ي can either be pronounced as ī or ya (يَ). But ī is more common than ya. For example:\n\n\nمَعِــي\nmaɛī\n« with me »\nمَعِــيَ\nmaɛiya\n« with me »\n\n\nHowever, when the vowel before ي is a long vowel or ay, then only ya may be used, not ī. Example:\n\nبُشْرَايَ\nbus͡hrāya\n« my good news »\n(The attached pronoun يَ is a possessor to بُشْرَىٰ.)\n\nWhen the letter before ي is another ي, then the two are combined with a ◌ّ thus: يَّ. For example:\n\nإِلَــيَّ\nilayya\n« to me »\nفِــيَّ\nfiyya\n« in me »\n\n\n\nAddition of a ن\nWhen the speaker’s attached pronoun ي is a direct object to a verb, then an extra ن is added before it to preserve the last vowel of the verb. For example:\n\nضَرَبَــنِــي زَيْدٌ\nd̤͡harabanī zaydun\n« Zayd beat me. »\nسَأَلَتْــنِــي زَيْنَبُ\nsaʾalatnī zaynabu\n« Zaynab asked me. »\nمَنَعَــنِــيَ الرَّجُلُ\nmanaɛaniya ‑rrajulu\n« The man prevented me. »\n\n\n\n17.5.0.1 After مِنْ and عَنْ\nWhen ي is attached to مِنْ and عَنْ, then the ن in them is doubled with a ◌ّ. Examples:\n\nقَرُبَ زَيدٌ مِنِّي\nqaruba zaydun minnī\n« Zayd was near from me. »\nسَأَلَتْ عَنِّي زَينَبُ\nsaʾalat ɛannī zaynabu\n« Zaynab asked about me. »",
+    "title": "16  The attached pronouns",
+    "section": "16.5 Rules for ي « me »",
+    "text": "16.5 Rules for ي « me »\n\nThe previous vowel is forced to have a ◌ِ\nWhen the vowel before ي is a short vowel, then it is forced to take a ◌ِ. For example:\n\n\nقَرَأَ زَيْدٌ كِتَابِــي\nqaraʾa zaydun kitābī\n« Zayd read my book. »\n\nIn example (18) above, the direct object كِتَاب « book » was to have a ◌َ for its case-marker because of its a-case. But the attached pronoun ي forced it to have a ◌ِ at its end.\n\n\nي may be ī or ya\nOptionally, ي can either be pronounced as ī or ya (يَ). But ī is more common than ya. For example:\n\n\nمَعِــي\nmaɛī\n« with me »\nمَعِــيَ\nmaɛiya\n« with me »\n\n\nHowever, when the vowel before ي is a long vowel or ay, then only ya may be used, not ī. Example:\n\nبُشْرَايَ\nbus͡hrāya\n« my good news »\n(The attached pronoun يَ is a possessor to بُشْرَىٰ.)\n\nWhen the letter before ي is another ي, then the two are combined with a ◌ّ thus: يَّ. For example:\n\nإِلَــيَّ\nilayya\n« to me »\nفِــيَّ\nfiyya\n« in me »\n\n\n\nAddition of a ن\nWhen the speaker’s attached pronoun ي is a direct object to a verb, then an extra ن is added before it to preserve the last vowel of the verb. For example:\n\nضَرَبَــنِــي زَيْدٌ\nd̤͡harabanī zaydun\n« Zayd beat me. »\nسَأَلَتْــنِــي زَيْنَبُ\nsaʾalatnī zaynabu\n« Zaynab asked me. »\nمَنَعَــنِــيَ الرَّجُلُ\nmanaɛaniya ‑rrajulu\n« The man prevented me. »\n\n\n\n16.5.0.1 After مِنْ and عَنْ\nWhen ي is attached to مِنْ and عَنْ, then the ن in them is doubled with a ◌ّ. Examples:\n\nقَرُبَ زَيدٌ مِنِّي\nqaruba zaydun minnī\n« Zayd was near from me. »\nسَأَلَتْ عَنِّي زَينَبُ\nsaʾalat ɛannī zaynabu\n« Zaynab asked about me. »",
     "crumbs": [
-      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The attached pronouns</span>"
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The attached pronouns</span>"
     ]
   },
   {
     "objectID": "content/attached_pronouns.html#the-attached-pronouns-with-ل",
     "href": "content/attached_pronouns.html#the-attached-pronouns-with-ل",
-    "title": "17  The attached pronouns",
-    "section": "17.6 The attached pronouns with لِ",
-    "text": "17.6 The attached pronouns with لِ\nWith the excepton of the the speaker attached pronoun ي, when the attached pronouns are attached to the preposition لِ, then the preposition is changed to لَ. Examples:\n\n\n\n\n\n\n\n\nلَهُ\nlahū\n« for him »\n\n\nلَهَا\nlahā\n« for her »\n\n\nلَكَ\nlaka\n« for youm.sg. »\n\n\nلَكِ\nlaki\n« for youf.sg. »\n\n\nلِي/لِيَ\nlī/liya\n« for me »",
+    "title": "16  The attached pronouns",
+    "section": "16.6 The attached pronouns with لِ",
+    "text": "16.6 The attached pronouns with لِ\nWith the excepton of the the speaker attached pronoun ي, when the attached pronouns are attached to the preposition لِ, then the preposition is changed to لَ. Examples:\n\n\n\n\n\n\n\n\nلَهُ\nlahū\n« for him »\n\n\nلَهَا\nlahā\n« for her »\n\n\nلَكَ\nlaka\n« for youm.sg. »\n\n\nلَكِ\nlaki\n« for youf.sg. »\n\n\nلِي/لِيَ\nlī/liya\n« for me »",
     "crumbs": [
-      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The attached pronouns</span>"
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The attached pronouns</span>"
     ]
   },
   {
     "objectID": "content/attached_pronouns.html#the-attached-pronouns-are-not-used-with-the-preposition-ك",
     "href": "content/attached_pronouns.html#the-attached-pronouns-are-not-used-with-the-preposition-ك",
-    "title": "17  The attached pronouns",
-    "section": "17.7 The attached pronouns are not used with the preposition كَ",
-    "text": "17.7 The attached pronouns are not used with the preposition كَ\nThe attached pronouns are not used with the preposition كَ ka « like ». Instead the noun مِثْل mit͡hl « similar » is used instead. Examples:\n\n✗ زَيْدٌ كَــهُ\n✓ زَيْدٌ مِثْلُــهُ\n« Zayd is like him. »",
+    "title": "16  The attached pronouns",
+    "section": "16.7 The attached pronouns are not used with the preposition كَ",
+    "text": "16.7 The attached pronouns are not used with the preposition كَ\nThe attached pronouns are not used with the preposition كَ ka « like ». Instead the noun مِثْل mit͡hl « similar » is used instead. Examples:\n\n✗ زَيْدٌ كَــهُ\n✓ زَيْدٌ مِثْلُــهُ\n« Zayd is like him. »",
     "crumbs": [
-      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The attached pronouns</span>"
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The attached pronouns</span>"
     ]
   },
   {
     "objectID": "content/attached_pronouns.html#بين-bayna-between-with-two-pronouns",
     "href": "content/attached_pronouns.html#بين-bayna-between-with-two-pronouns",
-    "title": "17  The attached pronouns",
-    "section": "17.8 بَيْنَ bayna « between » with two pronouns",
-    "text": "17.8 بَيْنَ bayna « between » with two pronouns\nIf we want to use بَيْنَ with two pronouns, then بَيْنَ will occur twice: one with each pronoun. For example:\n\nبَيْنِي وَبَيْنَهُ\nbaynī wabaynahū\n« between me and him »\n\nWhen nouns are used instead of pronouns, then بَيْنَ need not be repeated. For example:\n\nبَيْنَ زَيْدٍ وَيُوسُفَ\nbayna zaydin wayūsufa\n« between me and Yūsuf »",
+    "title": "16  The attached pronouns",
+    "section": "16.8 بَيْنَ bayna « between » with two pronouns",
+    "text": "16.8 بَيْنَ bayna « between » with two pronouns\nIf we want to use بَيْنَ with two pronouns, then بَيْنَ will occur twice: one with each pronoun. For example:\n\nبَيْنِي وَبَيْنَهُ\nbaynī wabaynahū\n« between me and him »\n\nWhen nouns are used instead of pronouns, then بَيْنَ need not be repeated. For example:\n\nبَيْنَ زَيْدٍ وَيُوسُفَ\nbayna zaydin wayūsufa\n« between me and Yūsuf »",
     "crumbs": [
-      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The attached pronouns</span>"
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>The attached pronouns</span>"
     ]
   },
   {
     "objectID": "content/doer_pronouns.html",
     "href": "content/doer_pronouns.html",
-    "title": "18  The doer pronouns for the sc verb",
+    "title": "17  The doer pronouns for the sc verb",
     "section": "",
-    "text": "18.1 Both doer and attached direct object pronouns\nIn Chapter 16 and Chapter 17, we studied the detached and attached pronouns. There is a third category of pronouns, called the doer pronouns. These are the doer pronouns for sc verbs:\nWe will explain what virtual means shortly, if Allah wills.\nAs the name suggests, doer pronouns are used in place of a noun that is the doer of a verb. The doer pronouns are attached to the verb for which they are the doer. The last vowel of the verb is converted to a ◌ْ (if not already so) before attaching the doer pronoun. Here are some examples:\nBy the way, the significance of the name sc (suffix-conjugated) verb should now be apparent to you. The verb is conjugated, i.e. modified for different doer pronouns, by adding suffixes to it.\nThere is another form of verb called a pc (prefix-conjugated) verb. It will be prefixed when conjugated. We will study it in ?sec-mudarie-ucase, if Allah wills.\nIf a verb with a doer pronoun has an attached pronoun as the direct object, then the doer pronoun is attached first, and then the direct object pronoun is attached. Examples:",
+    "text": "17.1 Both doer and attached direct object pronouns\nIn Chapter 15 and Chapter 16, we studied the detached and attached pronouns. There is a third category of pronouns, called the doer pronouns. These are the doer pronouns for sc verbs:\nWe will explain what virtual means shortly, if Allah wills.\nAs the name suggests, doer pronouns are used in place of a noun that is the doer of a verb. The doer pronouns are attached to the verb for which they are the doer. The last vowel of the verb is converted to a ◌ْ (if not already so) before attaching the doer pronoun. Here are some examples:\nBy the way, the significance of the name sc (suffix-conjugated) verb should now be apparent to you. The verb is conjugated, i.e. modified for different doer pronouns, by adding suffixes to it.\nThere is another form of verb called a pc (prefix-conjugated) verb. It will be prefixed when conjugated. We will study it in ?sec-mudarie-ucase, if Allah wills.\nIf a verb with a doer pronoun has an attached pronoun as the direct object, then the doer pronoun is attached first, and then the direct object pronoun is attached. Examples:",
     "crumbs": [
-      "<span class='chapter-number'>18</span>  <span class='chapter-title'>The doer pronouns for the [sc]{.smallcaps} verb</span>"
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The doer pronouns for the [sc]{.smallcaps} verb</span>"
     ]
   },
   {
     "objectID": "content/doer_pronouns.html#both-doer-and-attached-direct-object-pronouns",
     "href": "content/doer_pronouns.html#both-doer-and-attached-direct-object-pronouns",
-    "title": "18  The doer pronouns for the sc verb",
+    "title": "17  The doer pronouns for the sc verb",
     "section": "",
     "text": "ضَرَبْــتَنِي\nd̤͡harabtanī\n« Youm.sg. hit me »\nسَأَلْــتِهَا\nsaʾaltihā\n« Youf.sg. asked her. »\nمَنَعْــتُكَ\nmanaɛtuka\n« I prevented you. »",
     "crumbs": [
-      "<span class='chapter-number'>18</span>  <span class='chapter-title'>The doer pronouns for the [sc]{.smallcaps} verb</span>"
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The doer pronouns for the [sc]{.smallcaps} verb</span>"
     ]
   },
   {
     "objectID": "content/doer_pronouns.html#the-virtual-doer-pronouns",
     "href": "content/doer_pronouns.html#the-virtual-doer-pronouns",
-    "title": "18  The doer pronouns for the sc verb",
-    "section": "18.2 The virtual doer pronouns",
-    "text": "18.2 The virtual doer pronouns\n\nIf we want to say « he went », then we will simply say the verb ذَهَبَ by itself:\n\nذَهَبَ\nd͡hahaba\n« [He] went. »\n\nThis is a complete sentence. However, remember that in Chapter 9 we stated that a verbal sentence has two parts:\n\nThe verb\nThe verb’s doer (occurring after the verb in sentence word order).\n\nBut where are these two parts in example (7) above? We see the verb ذَهَبَ, but where is its doer after it?\nIn order to comply with the above stated rule for verbal sentences, we implicate a virtual doer pronoun. This virtual doer pronoun is (virtually) attached to the verb and gives the meaning « he ».\nBy the way, it is not just for rote compliance to a rule that we implicate a virtual doer. The presence of this doer « he » is understood (in context) in the mind of a listener when ذَهَبَ is said by itself as a sentence.\nWhen a verb with a virtual doer pronoun also has an attached pronoun for a direct object, it is attached to the verb directly. And the virtual doer pronoun is assumed to be attached before it. For example:\n\nضَرَبَــنِي\nd̤͡harabanī\n« [He] beat me. »",
+    "title": "17  The doer pronouns for the sc verb",
+    "section": "17.2 The virtual doer pronouns",
+    "text": "17.2 The virtual doer pronouns\n\nIf we want to say « he went », then we will simply say the verb ذَهَبَ by itself:\n\nذَهَبَ\nd͡hahaba\n« [He] went. »\n\nThis is a complete sentence. However, remember that in Chapter 8 we stated that a verbal sentence has two parts:\n\nThe verb\nThe verb’s doer (occurring after the verb in sentence word order).\n\nBut where are these two parts in example (7) above? We see the verb ذَهَبَ, but where is its doer after it?\nIn order to comply with the above stated rule for verbal sentences, we implicate a virtual doer pronoun. This virtual doer pronoun is (virtually) attached to the verb and gives the meaning « he ».\nBy the way, it is not just for rote compliance to a rule that we implicate a virtual doer. The presence of this doer « he » is understood (in context) in the mind of a listener when ذَهَبَ is said by itself as a sentence.\nWhen a verb with a virtual doer pronoun also has an attached pronoun for a direct object, it is attached to the verb directly. And the virtual doer pronoun is assumed to be attached before it. For example:\n\nضَرَبَــنِي\nd̤͡harabanī\n« [He] beat me. »",
     "crumbs": [
-      "<span class='chapter-number'>18</span>  <span class='chapter-title'>The doer pronouns for the [sc]{.smallcaps} verb</span>"
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The doer pronouns for the [sc]{.smallcaps} verb</span>"
     ]
   },
   {
     "objectID": "content/doer_pronouns.html#the-virtual-doer-pronoun-for-she",
     "href": "content/doer_pronouns.html#the-virtual-doer-pronoun-for-she",
-    "title": "18  The doer pronouns for the sc verb",
-    "section": "18.3 The virtual doer pronoun for « she »",
-    "text": "18.3 The virtual doer pronoun for « she »\nThe doer pronoun for « she » is virtual just like that for « he ».\nThe only difference is that the تْ feminine marker is kept attached to the verb when its doer pronoun is « she ». So we will say\n\nذَهَبَتْ\nd͡hahabat\n« [She] went. »\n\nتْ in example (9) above is not itself the doer. This is because this تْ remains attached when there is a doer noun, like in:\n\nذَهَبَتْ زَيْنَبُ\nd͡hahabat zaynabu\n« Zaynab went. »\n\nThe doer of the verb ذَهَبَ in example (9) is زَيْنَب, not تْ. Therefore تْ is always only a feminine marker.\n\n18.3.1 Differentiating between « youf.sg. » and « she » doer pronouns\nConsider the following examples:\n\nسَأَلْتِ الرَّجُلَ\nsaʾalti ‑rrajula\n« Youf.sg. asked the man. »\nسَأَلَتِ الرَّجُلَ\nsaʾalati ‑rrajula\n« [She] asked the man. »\n\nThe two examples are very similar in appearance but have different meanings.\nIn example (12), the doer is the virtual « she ». The feminine marker ت has a ◌ِ because it is connecting over the connecting hamzah in الرَّجُل.\nYou should take care to differentiate between the two similar looking sentences.",
+    "title": "17  The doer pronouns for the sc verb",
+    "section": "17.3 The virtual doer pronoun for « she »",
+    "text": "17.3 The virtual doer pronoun for « she »\nThe doer pronoun for « she » is virtual just like that for « he ».\nThe only difference is that the تْ feminine marker is kept attached to the verb when its doer pronoun is « she ». So we will say\n\nذَهَبَتْ\nd͡hahabat\n« [She] went. »\n\nتْ in example (9) above is not itself the doer. This is because this تْ remains attached when there is a doer noun, like in:\n\nذَهَبَتْ زَيْنَبُ\nd͡hahabat zaynabu\n« Zaynab went. »\n\nThe doer of the verb ذَهَبَ in example (9) is زَيْنَب, not تْ. Therefore تْ is always only a feminine marker.\n\n17.3.1 Differentiating between « youf.sg. » and « she » doer pronouns\nConsider the following examples:\n\nسَأَلْتِ الرَّجُلَ\nsaʾalti ‑rrajula\n« Youf.sg. asked the man. »\nسَأَلَتِ الرَّجُلَ\nsaʾalati ‑rrajula\n« [She] asked the man. »\n\nThe two examples are very similar in appearance but have different meanings.\nIn example (12), the doer is the virtual « she ». The feminine marker ت has a ◌ِ because it is connecting over the connecting hamzah in الرَّجُل.\nYou should take care to differentiate between the two similar looking sentences.",
     "crumbs": [
-      "<span class='chapter-number'>18</span>  <span class='chapter-title'>The doer pronouns for the [sc]{.smallcaps} verb</span>"
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The doer pronouns for the [sc]{.smallcaps} verb</span>"
     ]
   },
   {
     "objectID": "content/doer_pronouns.html#how-to-tell-when-the-doer-is-a-virtual-pronoun-vs-a-noun",
     "href": "content/doer_pronouns.html#how-to-tell-when-the-doer-is-a-virtual-pronoun-vs-a-noun",
-    "title": "18  The doer pronouns for the sc verb",
-    "section": "18.4 How to tell when the doer is a virtual pronoun vs a noun",
-    "text": "18.4 How to tell when the doer is a virtual pronoun vs a noun\nBecause the virtual doer pronoun is invisible, you should take care to not assume it until you are sure that there is no other noun that can be the doer. Consider the following example:\n\nذَهَبَ مَعَ زَيْدٍ فِي الصَّبَاحِ رَجُلٌ\nd͡hahaba maɛa zaydin fi ‑ṣṣabāḥi rajulun\n« A man went with Zayd in the morning. »\n\nIn example (13) above, at first sight, the verb ذَهَبَ is by itself. So one might incorrectly think that its doer is the virtual pronoun « he ». But its doer is actually the noun رَجُلٌ « the man » all the way at the end of the sentence. This pushing of the doer of a verb toward the end of a sentence is especially common when it is an indefinite noun.\nSo whenever you see a verb by itself, keep looking within the sentence to see if there is any u-case noun anywhere after it. If there is one, then it will be the doer. Otherwise, you may implicate a virtual doer pronoun.",
+    "title": "17  The doer pronouns for the sc verb",
+    "section": "17.4 How to tell when the doer is a virtual pronoun vs a noun",
+    "text": "17.4 How to tell when the doer is a virtual pronoun vs a noun\nBecause the virtual doer pronoun is invisible, you should take care to not assume it until you are sure that there is no other noun that can be the doer. Consider the following example:\n\nذَهَبَ مَعَ زَيْدٍ فِي الصَّبَاحِ رَجُلٌ\nd͡hahaba maɛa zaydin fi ‑ṣṣabāḥi rajulun\n« A man went with Zayd in the morning. »\n\nIn example (13) above, at first sight, the verb ذَهَبَ is by itself. So one might incorrectly think that its doer is the virtual pronoun « he ». But its doer is actually the noun رَجُلٌ « the man » all the way at the end of the sentence. This pushing of the doer of a verb toward the end of a sentence is especially common when it is an indefinite noun.\nSo whenever you see a verb by itself, keep looking within the sentence to see if there is any u-case noun anywhere after it. If there is one, then it will be the doer. Otherwise, you may implicate a virtual doer pronoun.",
     "crumbs": [
-      "<span class='chapter-number'>18</span>  <span class='chapter-title'>The doer pronouns for the [sc]{.smallcaps} verb</span>"
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>The doer pronouns for the [sc]{.smallcaps} verb</span>"
     ]
   },
   {
@@ -1087,7 +1067,7 @@
     "href": "content/further.html",
     "title": "Appendix B — Further grammar studies",
     "section": "",
-    "text": "Once you are on track to reading Arabic books, you should consider studying advanced Arabic grammar. The reasons are twofold:\n\nThe Quran has much grammar that is not covered in this book. Studying advanced grammar will help with your understanding of the Quran in its native text, if Allah wills.\nAlmost all branches of Islamic studies are based on the text of the Quran and the Hadith. Scholars frequently discuss Arabic grammar, with its native terminology, in books that deal with different fields within Islamic studies. Being familiar with the advanced concepts and the native terminology of Arabic is therefore almost a prerequisite for all these fields.\n\nAs for books to continue studying Arabic grammar, there are quite a few choices. We will review some of them below:\n\nWilliam Wright, A Grammar of the Arabic Language, 1896–1898 ce\nWilliam Wright was a professor of Arabic at the University of Cambridge. He wrote a reference grammar of Classical Arabic. Its third edition was published in two volumes in 1896–1898 ce.\nWright’s grammar is an invaluable desk reference for the student of Arabic who is approaching the subject from the Western academic tradition. It is a very comprehensive and professional work, with complete indexes that help in locating quickly the topic of grammar which one needs to look up.\nIts main drawback is that it uses Latin based grammatical terminology like accusative, jussive, nomina agenti, etc. which are difficult for today’s student to come to terms with. However, once you accept that names are just names, you may find that it is actually quite easy to navigate through.\nHowever, Wright’s Grammar is purely a reference grammar. It is not meant to be read cover-to-cover. So, due to no fault of its own, topics are distributed throughout the two volumes, in an order which is only navigable via the table of contents and the index. A minor quibble is that it seems to us that some topics in syntax are not as fully fleshed out as one would like.\nWright’s Grammar is re-printed by Dover Publications and is available for purchase. An online scanned version can also be found at https://archive.org/details/AGrammarOfTheArabicLanguageV1.\n\n\nM. S. Howell, A Grammar of the Classical Arabic Language, 1880–1911 ce\nMortimer Sloper Howell was a British magistrate in colonial India. He wrote a voluminous grammar of Classical Arabic, that was published in seven books from 1880–1911 ce.\nHowell’s approach was to use the native Arabic grammatical tradition as the basis of his work. So much so, that it can even be described as a translation of a composite of some of the standard works in native Arabic grammar. Despite its sticking to the native Arabic grammatical tradition, it too uses Latin based terminology.\nThis work is so massive, and so inundated with abstruse terminology, abbreviations and references, that most students would find it difficult to wade in. However, once you find your topic, and get past the terminological hurdles, it has a real wealth of grammatical knowledge in it. And it is such a monumental labor of love, that we cannot help but list it here.\nThe grammar is out of print, but scanned versions may be found online, for example, at https://archive.org/details/howellarabicgrammar2013. A web based version, that attempts to alleviate some of the difficulties in navigating through the text, may be found at https://adamiturabi.github.io/howell-navigator/.\n\n\nThis author, A Second Course in Standard Classical Arabic, (forthcoming, if Allah wills)\nThis is our own humble entry to the field. It continues where this book leaves off. It is meant to be read in order, from beginning to end. We start with Arabic grammatical theory and build upon it to explain syntax and meaning. It is not meant to be a comprehensive reference grammar.\nNotably, we use terminology from the native Arabic grammatical tradition, instead of English based terms. The advantage, as we see it, is that the student will be able to relate to grammatical terminology that he finds in native Arabic grammar and Islamic studies books. But the drawback is that the student has to immediately jump from using words like adjective and adverb to using words like naɛt and ḍ͡harf. We found no other way around this terminology dilemma, because English based terms are actually Latin based, and the more advanced they are. the more obscure they get. And if we invented our own terms in an attempt to make them easier, then the student would have to learn those solely for use within our book.\n\n\nالنَّحْوُ الْوَاضِحُ لِعَلِيّ الْجَارِم ومُصْطَفَى أَمِين\nAl‑naḥw al‑wād̤͡hiḥ by Ɛaliyy al‑Jārim and Muṣṭafā Amīn is an introductory work in Arabic grammar published in two volumes in 1930 ce. It is meant for Arab students, i.e. students who can already understand Arabic. It teaches Arabic grammatical terminology and الإِعْرَاب (iɛrāb).\nIɛrāb is the grammatical exercise of parsing and analyzing each word in a sentence, and listing its grammatical function. It is the traditional grammar exercise taught to Arabs in school. And it is essential to understanding grammatical discourse in Arabic books.\nMany different versions of this book are available. We recommend that you use one with an answer key. And we recommend that you do all the iɛrāb exercises in each chapter and check your work with the answer key.\n\n\nOther works\nIn additon to the above works, the student may also be interested in the following excellent works on Modern Standard Arabic:\n\nKarin C. Ryding, A Reference Grammar of Modern Standard Arabic, 2005 ce.\nVicente Cantarino, Syntax of Modern Arabic Prose, 3 vols., 1974–1976 ce.\n\nAnd for students who are interested in studying Arabic grammar in Arabic, they can study (after النَّحْوُ الْوَاضِحُ above):\n\nالآجُرُّومِيَّة\nأَلْفِيَّةُ ابْنُ مَالِكٍ\n\nWhen a student has studied these works, he will, if Allah wills, no longer need our direction in determining which book to study next.",
+    "text": "Once you are on track to reading Arabic books, you should consider studying advanced Arabic grammar. The reasons are twofold:\n\nThe Quran has much grammar that is not covered in this book. Studying advanced grammar will help with your understanding of the Quran in its native text, if Allah wills.\nAlmost all branches of Islamic studies are based on the text of the Quran and the Hadith. Scholars frequently discuss Arabic grammar, with its native terminology, in books that deal with different fields within Islamic studies. Being familiar with the advanced concepts and the native terminology of Arabic is therefore almost a prerequisite for all these fields.\n\nAs for books to continue studying Arabic grammar, there are quite a few choices. We will review some of them below:\n\nWilliam Wright, A Grammar of the Arabic Language, 1896–1898 ce\nWilliam Wright was a professor of Arabic at the University of Cambridge. He wrote a reference grammar of Classical Arabic. Its third edition was published in two volumes in 1896–1898 ce.\nWright’s grammar is an invaluable desk reference for the student of Arabic who is approaching the subject from the Western academic tradition. It is a very comprehensive and professional work, with complete indexes that help in locating quickly the topic of grammar which one needs to look up.\nIts main drawback is that it uses Latin based grammatical terminology like accusative, jussive, nomina agenti, etc. which are difficult for today’s student to come to terms with. However, once you accept that names are just names, you may find that it is actually quite easy to navigate through.\nHowever, Wright’s Grammar is purely a reference grammar. It is not meant to be read cover-to-cover. So, due to no fault of its own, topics are distributed throughout the two volumes, in an order which is only navigable via the table of contents and the index. A minor quibble is that it seems to us that some topics in syntax are not as fully fleshed out as one would like.\nWright’s Grammar is re-printed by Dover Publications and is available for purchase. An online scanned version can also be found at https://archive.org/details/AGrammarOfTheArabicLanguageV1.\n\n\nM. S. Howell, A Grammar of the Classical Arabic Language, 1880–1911 ce\nMortimer Sloper Howell was a British magistrate in colonial India. He wrote a voluminous grammar of Classical Arabic, that was published in seven books from 1880–1911 ce.\nHowell’s approach was to use the native Arabic grammatical tradition as the basis of his work. So much so, that it can even be described as a translation of a composite of some of the standard works in native Arabic grammar. Despite its sticking to the native Arabic grammatical tradition, it too uses Latin based terminology.\nThis work is so massive, and so inundated with abstruse terminology, abbreviations and references, that most students would find it difficult to wade in. However, once you find your topic, and get past the terminological hurdles, it has a real wealth of grammatical knowledge in it. And it is such a monumental labor of love, that we cannot help but list it here.\nThe grammar is out of print, but scanned versions may be found online, for example, at https://archive.org/details/howellarabicgrammar2013. A web based version, that attempts to alleviate some of the difficulties in navigating through the text, may be found at https://adamiturabi.github.io/howell-navigator/.\n\n\nThis author, A Second Course in Standard Classical Arabic, (forthcoming, if Allah wills)\nThis is our own humble entry to the field. It continues where this book leaves off. It is meant to be read in order, from beginning to end. We start with Arabic grammatical theory and build upon it to explain syntax and meaning. It is not meant to be a comprehensive reference grammar.\nNotably, we use terminology from the native Arabic grammatical tradition, instead of English based terms. The advantage, as we see it, is that the student will be able to relate to grammatical terminology that he finds in native Arabic grammar and Islamic studies books. But the drawback is that the student has to immediately jump from using words like adjective and adverb to using words like naɛt and ḍ͡harf. We found no other way around this terminology dilemma, because English based terms are actually Latin based, and the more advanced they are. the more obscure they get. And if we invented our own terms in an attempt to make them easier, then the student would have to learn those solely for use within our book.\n\n\nالنحو الواضح لعلي الجارم ومصطفى أمين\nAl‑naḥw al‑wād̤͡hiḥ by Ali al-Jarim and Mustafa Amin is an introductory work in Arabic grammar published in two volumes in 1930 ce. It is meant for Arab students, i.e. students who can already understand Arabic. It teaches Arabic grammatical terminology and الإِعْرَاب (iɛrāb).\nIɛrāb is the grammatical exercise of parsing and analyzing each word in a sentence, and listing its grammatical function. It is the traditional grammar exercise taught to Arabs in school. And it is essential to understanding grammatical discourse in Arabic books.\nMany different versions of this book are available. We recommend that you use one with an answer key. And we recommend that you do all the iɛrāb exercises in each chapter and check your work with the answer key.\n\n\nOther works\nIn additon to the above works, the student may also be interested in the following excellent works on Modern Standard Arabic:\n\nKarin C. Ryding, A Reference Grammar of Modern Standard Arabic, 2005 ce.\nVicente Cantarino, Syntax of Modern Arabic Prose, 3 vols., 1974–1976 ce.\n\nAnd for students who are interested in studying Arabic grammar in Arabic, they can study (after النحو الواضح above):\n\nالآجُرُّومِيَّة\nألفية ابن مالك\n\nWhen a student has studied these works, he will, if Allah wills, no longer need our direction in determining which book to study next.",
     "crumbs": [
       "Appendices",
       "<span class='chapter-number'>B</span>  <span class='chapter-title'>Further grammar studies</span>"
