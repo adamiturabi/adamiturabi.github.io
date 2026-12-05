@@ -5,11 +5,23 @@ project:
     - "cp google82f5d2482ec76558.html docs"
 
 website:
-  title: "adamiturabi"
+  title: Learn Classical Arabic
+  site-url: https://adamiturabi.github.io/
   navbar:
-    left:
-      - href: index.qmd
-        text: Home
+    background: primary
+    right:
+    - href: index.qmd
+      text: Home
+    - text: Books
+      menu:
+      - href: arabic-first-course/index.html
+        text: A First Course in Standard Classical Arabic
+      - href: arabic-tutorial-book/index.html
+        text: A Second Course in Standard Classical Arabic
+      - href: howell-navigator/index.html
+        text: Howell's A Grammar of Classical Arabic
+    - href: about.qmd
+      text: About
 
 format:
   html:

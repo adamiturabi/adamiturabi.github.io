@@ -1,9 +1,16 @@
 [
   {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About\nNothing here yet"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Arabic learner books",
+    "title": "Learn Classical Arabic",
     "section": "",
-    "text": "بسم الله الرحمن الرحيم\nWelcome to my website for Arabic learners.\nHere are some books to help you in your Arabic learning journey:\n\nA First Course in Standard Classical Arabic (work-in-progress)\nA Second Course in Standard Classical Arabic (work-in-progress)\nHowell’s A Grammar of the Classical Arabic Language\n\nThey are also accesible via the top navigation bar.\nHere are some other projects I am working on:\n\nقواعد كتابة الهمزة\nAn Arabic article for explaining the rules for writing hamza.\nTimeline of Arabic grammarians\nMinimum(ish) Working Example of Quarto with Arabic RTL text in an LTR document\nHava Arabic Dictionary digitization project\n(work in progress)"
+    "text": "بسم الله الرحمن الرحيم\nWelcome to my website for learning Classical Arabic.\nHere are some books to help you in your Arabic learning journey:\n\nA First Course in Standard Classical Arabic (work-in-progress)\nA Second Course in Standard Classical Arabic (work-in-progress)\nHowell’s A Grammar of the Classical Arabic Language\n\nThey are also accesible via the Books button in the top navigation bar.\nHere are some other projects I am working on:\n\nقواعد كتابة الهمزة\nAn Arabic article for explaining the rules for writing hamza.\nTimeline of Arabic grammarians\nMinimum(ish) Working Example of Quarto with Arabic RTL text in an LTR document\nHava Arabic Dictionary digitization project\n(work in progress)"
   }
 ]

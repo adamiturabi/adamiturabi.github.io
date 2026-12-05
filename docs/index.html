@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Arabic learner books – adamiturabi</title>
+<title>Learn Classical Arabic</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -87,17 +87,40 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">adamiturabi</span>
+    <span class="navbar-title">Learn Classical Arabic</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link active" href="./index.html" aria-current="page"> 
 <span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-books" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Books</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-books">    
+        <li>
+    <a class="dropdown-item" href="./arabic-first-course/index.html">
+ <span class="dropdown-text">A First Course in Standard Classical Arabic</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./arabic-tutorial-book/index.html">
+ <span class="dropdown-text">A Second Course in Standard Classical Arabic</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./howell-navigator/index.html">
+ <span class="dropdown-text">Howell’s A Grammar of Classical Arabic</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -119,7 +142,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Arabic learner books</h1>
+<h1 class="title">Learn Classical Arabic</h1>
 </div>
 
 
@@ -137,14 +160,14 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>بسم الله الرحمن الرحيم</p>
-<p>Welcome to my website for Arabic learners.</p>
+<p>Welcome to my website for learning Classical Arabic.</p>
 <p>Here are some books to help you in your Arabic learning journey:</p>
 <ul>
 <li><a href="https://adamiturabi.github.io/arabic-first-course/"><em>A First Course in Standard Classical Arabic</em></a> (work-in-progress)</li>
 <li><a href="https://adamiturabi.github.io/arabic-tutorial-book/"><em>A Second Course in Standard Classical Arabic</em></a> (work-in-progress)</li>
 <li><a href="https://adamiturabi.github.io/howell-navigator/">Howell’s <em>A Grammar of the Classical Arabic Language</em></a></li>
 </ul>
-<p>They are also accesible via the top navigation bar.</p>
+<p>They are also accesible via the Books button in the top navigation bar.</p>
 <p>Here are some other projects I am working on:</p>
 <ul>
 <li><a href="https://adamiturabi.github.io/hamza-rules-arabic/">قواعد كتابة الهمزة</a><br>
@@ -231,7 +254,7 @@ An Arabic article for explaining the rules for writing hamza.</li>
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/adamiturabi\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

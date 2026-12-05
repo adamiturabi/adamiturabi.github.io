@@ -1,10 +1,10 @@
 ---
-title: "Arabic learner books"
+title: "Learn Classical Arabic"
 ---
 
 بسم الله الرحمن الرحيم
 
-Welcome to my website for Arabic learners.
+Welcome to my website for learning Classical Arabic.
 
 Here are some books to help you in your Arabic learning journey:
 
@@ -12,7 +12,7 @@ Here are some books to help you in your Arabic learning journey:
 * [_A Second Course in Standard Classical Arabic_](https://adamiturabi.github.io/arabic-tutorial-book/) (work-in-progress)
 * [Howell's _A Grammar of the Classical Arabic Language_](https://adamiturabi.github.io/howell-navigator/)
 
-They are also accesible via the top navigation bar.
+They are also accesible via the Books button in the top navigation bar.
 
 Here are some other projects I am working on:
 
