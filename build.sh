@@ -16,7 +16,7 @@ git sparse-checkout set docs
 
 # Copy into docs dir
 cd ..
-cp -r $REPO_NAME/docs docs/$REPO_NAME
+cp -r $REPO_NAME/docs/* docs/$REPO_NAME/
 
 rm -rf $REPO_NAME
 
