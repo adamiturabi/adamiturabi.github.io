@@ -26,6 +26,11 @@ website:
 
 format:
   html:
+    mainfont: "CharisW"
+    mainfontoptions: Numbers=OldStyle
+    sansfont: "CharisW"
+    monofont: "DejaVu Sans Mono" # set size in CSS using class "sourceCode"
+    linkcolor: "hsl(210,10.3448275862%,47.7450980392%)" # obtained by inspecting webpage
     theme:
       - cosmo
       - brand

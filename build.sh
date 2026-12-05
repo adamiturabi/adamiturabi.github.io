@@ -1,11 +1,11 @@
 #!/usr/local/bin/bash
-#quarto render
+quarto render
 
 # checkout first course html
 
 # create empty dir in docs dir
 REPO_NAME=arabic-first-course-book
-#mkdir -p docs/$REPO_NAME
+mkdir -p docs/$REPO_NAME
 
 # Clone metadata only into a specific subfolder (avoids conflicts with your current repo)
 #git clone --depth 1 --filter=blob:none --sparse git@github.com:adamiturabi/$REPO_NAME $REPO_NAME
