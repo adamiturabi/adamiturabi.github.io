@@ -2,36 +2,8 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "My Page",
+    "title": "Arabic learner books",
     "section": "",
-    "text": "https://github.com/adamiturabi"
-  },
-  {
-    "objectID": "index.html#my-github-page",
-    "href": "index.html#my-github-page",
-    "title": "My Page",
-    "section": "",
-    "text": "https://github.com/adamiturabi"
-  },
-  {
-    "objectID": "index.html#my-projects",
-    "href": "index.html#my-projects",
-    "title": "My Page",
-    "section": "My projects",
-    "text": "My projects\nHere is a list of some of my projects:\n\nA Grammar of Standard Classical Arabic\nThis is an online book, rendered using Quarto, that aims to teach students Standard Classical Arabic. It is a work in progress.\nقواعد كتابة الهمزة\nRules for writing hamza.\nA web-book navigator for the PDFs of Howell’s A Grammar of the Classical Arabic Language (1880–1911).\nTimeline of Arabic grammarians\nMinimum(ish) Working Example of Quarto with Arabic RTL text in an LTR document\nHava Arabic Dictionary digitization project\n(work in progress)"
-  },
-  {
-    "objectID": "index.html#interesting-research-topics",
-    "href": "index.html#interesting-research-topics",
-    "title": "My Page",
-    "section": "Interesting research topics",
-    "text": "Interesting research topics\nHere are some research topics that I find interesting. I’m not sure I have the training to undertake them but I would be interested in reading dissertations/books/papers on them:\n\nHow did Classical Arabic express existential “There is a …” sentences? For example,\n\n“There is a god.”\n“There is a heaven and there is a hell.”\n\nMSA uses هناك and the modern vernaculars use various words like في، است, etc.\nSynchronically, how did Classical Arabic speakers get around it? What did the إسناد (مسند, مسند إليه) of such a sentence look like? Ideally, the research would include finding relevant examples in Jahili poetry and Hadith.\nDiachronically, was أَيْسَ used ubiquitously and then it became disused? Is it a cognate of Hebrew YESH (יֵשׁ)? What were the causes of Arabic losing أَيس , not needing an existential for a while, and then developing the existential في?\nSome relevant material:\n\nKhalid Said, “Existential Constructions in Classical Arabic and the Reduction of Deicticity in Modern Standard Arabic: A Comparative Study” https://www.academia.edu/94158819/\nAllahem, K. S., Alharbi, B. Y. (2023). On the Syntax of Existential Sentences in Standard Arabic. WORD, 69(2), 137–159. https://doi.org/10.1080/00437956.2023.2202603\n\nA unifying model that encapsulates تقدير, عمل, اشتغال and solves some of the problematic areas where عمل doesn’t seem fulfilling. Can we bring dependency grammar into the picture without throwing out عمل?\n\nIf you have any links to material on these topics, feel welcome to open a discussions thread here: https://github.com/adamiturabi/arabic-tutorial-book/discussions"
-  },
-  {
-    "objectID": "index.html#curated-list-of-online-books",
-    "href": "index.html#curated-list-of-online-books",
-    "title": "My Page",
-    "section": "Curated list of online books",
-    "text": "Curated list of online books\nHere is a list of online books with interesting design and good typesetting, that I have found:\n\nButterick’s Practical Typography\nSubject: Typography\nThe Art of Chance by Dennis Sun, Gene Kim, and Anav Sood\nSubject: Probability\nInteractive Linear Algebra by Dan Margalit, Joseph Rabinoff\nSubject: Linear Algebra\nIntroduction to Modern Statistics by Mine Çetinkaya-Rundel and Johanna Hardin\nSubject: Statistics\nMathNotes\nSubject: Math"
+    "text": "بسم الله الرحمن الرحيم\nWelcome to my website for Arabic learners.\nHere are some books to help you in your Arabic learning journey:\n\nA First Course in Standard Classical Arabic (work-in-progress)\nA Second Course in Standard Classical Arabic (work-in-progress)\nHowell’s A Grammar of the Classical Arabic Language\n\nThey are also accesible via the top navigation bar.\nHere are some other projects I am working on:\n\nقواعد كتابة الهمزة\nAn Arabic article for explaining the rules for writing hamza.\nTimeline of Arabic grammarians\nMinimum(ish) Working Example of Quarto with Arabic RTL text in an LTR document\nHava Arabic Dictionary digitization project\n(work in progress)"
   }
 ]
