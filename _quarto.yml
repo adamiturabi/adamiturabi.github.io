@@ -9,6 +9,7 @@ website:
   site-url: https://adamiturabi.github.io/
   navbar:
     background: primary
+    search: true
     right:
     - href: index.qmd
       text: Home
