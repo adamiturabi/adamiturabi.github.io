@@ -14,7 +14,7 @@ website:
       text: Home
     - text: Books
       menu:
-      - href: arabic-first-course/index.html
+      - href: arabic-first-course-book/index.html
         text: A First Course in Standard Classical Arabic
       - href: arabic-tutorial-book/index.html
         text: A Second Course in Standard Classical Arabic

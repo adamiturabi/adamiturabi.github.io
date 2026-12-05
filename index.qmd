@@ -8,7 +8,7 @@ Welcome to my website for learning Classical Arabic.
 
 Here are some books to help you in your Arabic learning journey:
 
-* [_A First Course in Standard Classical Arabic_](https://adamiturabi.github.io/arabic-first-course/) (work-in-progress)
+* [_A First Course in Standard Classical Arabic_](https://adamiturabi.github.io/arabic-first-course-book/) (work-in-progress)
 * [_A Second Course in Standard Classical Arabic_](https://adamiturabi.github.io/arabic-tutorial-book/) (work-in-progress)
 * [Howell's _A Grammar of the Classical Arabic Language_](https://adamiturabi.github.io/howell-navigator/)
 
